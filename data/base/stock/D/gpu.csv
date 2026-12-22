@@ -1,0 +1,1427 @@
+seconds,gpu_c,power_w,instant_w,graphics_mhz,memory_mhz,vram_mib,util_pct,fan_pct,pstate,hw_thermal,sw_thermal,power_cap,hw_thermal_us,sw_thermal_us,power_brake_us,power_brake
+-3.57,36.44,19.68,18.41,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+-2.559,36.47,19.48,18.19,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+-1.562,36.53,19.61,18.42,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+-0.571,36.50,19.45,20.69,210,405,573,2,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+0.431,36.44,19.89,20.37,210,405,573,2,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1.438,36.56,19.30,18.52,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+2.441,36.47,19.47,18.90,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+3.432,36.41,19.08,18.69,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+4.435,36.56,19.81,18.47,210,405,573,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+5.426,36.44,19.28,18.55,210,405,572,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+6.428,36.50,19.64,18.38,210,405,572,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+7.434,36.59,19.32,18.86,210,405,568,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+8.432,36.56,19.80,20.85,210,405,568,2,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+9.453,36.53,19.40,20.00,210,405,568,2,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+10.445,36.50,19.62,18.76,210,405,568,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+11.451,40.16,38.76,110.30,1695,9501,899,4,0,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+12.429,43.31,111.87,112.09,1695,9501,2367,14,0,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+13.419,43.97,112.85,112.05,1695,9501,2723,7,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+14.436,44.47,112.11,112.03,1695,9501,3401,8,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+15.439,44.59,112.11,112.09,1695,9501,4073,7,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+16.437,44.91,112.45,112.27,1695,9501,4609,7,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+17.436,45.03,112.23,112.26,1695,9501,4609,0,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+18.445,40.91,86.65,36.05,390,810,4609,0,30,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+19.436,39.22,29.22,23.46,255,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+20.435,38.38,20.58,18.89,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+21.445,38.09,19.47,18.67,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+22.457,37.97,19.74,18.55,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+23.439,37.69,19.40,18.50,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+24.441,37.62,19.72,18.70,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+25.434,37.53,19.24,18.72,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+26.443,37.38,19.61,21.04,210,405,4609,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+27.437,37.31,19.14,18.77,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+28.427,37.19,19.46,18.37,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+29.43,37.12,19.24,18.60,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+30.426,37.00,19.50,18.19,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+31.436,36.91,19.14,18.62,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+32.442,36.88,19.37,18.84,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+33.432,36.69,19.16,19.04,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+34.435,36.72,19.43,19.87,210,405,4609,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+35.445,36.72,19.22,21.19,210,405,4609,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+36.43,36.53,19.44,18.71,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+37.456,36.50,19.23,18.83,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+38.435,36.41,19.56,18.89,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+39.442,36.34,18.99,18.43,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+40.436,36.25,19.29,18.48,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+41.442,36.19,19.05,18.76,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+42.44,36.22,19.51,18.80,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+43.434,36.03,18.96,20.10,210,405,4609,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+44.445,36.06,19.46,20.01,210,405,4609,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+45.44,36.09,19.08,18.41,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+46.432,35.84,19.83,18.72,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+47.429,35.84,19.31,18.45,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+48.426,35.88,19.59,18.44,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+49.445,35.72,19.23,18.60,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+50.435,35.66,19.53,18.62,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+51.431,35.66,19.13,18.66,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+52.431,35.75,19.85,26.09,210,405,4609,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+53.437,35.56,19.89,19.76,210,405,4609,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+54.463,35.47,19.54,18.22,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+55.435,35.50,19.00,17.90,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+56.431,35.31,19.35,18.24,210,405,4609,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+57.427,35.47,21.28,23.36,210,405,5581,3,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+58.434,35.75,26.12,25.56,285,405,6369,34,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+59.445,35.59,25.45,24.44,285,405,6919,22,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+60.436,35.50,25.98,18.68,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+61.431,35.31,19.00,20.77,210,405,6969,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+62.44,35.25,19.25,18.28,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+63.445,35.09,18.99,18.04,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+64.446,35.03,19.40,18.02,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+65.434,35.06,18.93,18.18,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+66.429,34.88,19.42,18.83,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+67.442,34.88,19.28,18.58,210,405,6969,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+68.445,35.31,24.65,29.69,210,405,6969,17,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+69.439,35.38,28.02,27.73,210,405,6997,18,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+70.433,35.34,28.25,26.56,210,405,7109,15,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+71.428,34.97,20.07,18.37,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+72.437,34.84,19.41,18.02,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+73.437,34.69,19.10,18.12,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+74.431,34.66,19.43,18.41,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+75.429,34.72,19.22,18.60,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+76.442,34.56,20.09,18.26,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+77.444,34.50,18.98,18.34,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+78.436,34.59,19.37,18.52,210,405,7109,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+79.431,34.47,19.10,18.78,210,405,7109,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+80.428,34.50,19.48,20.37,210,405,7109,2,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+81.443,34.44,19.01,20.53,210,405,7109,2,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+82.445,34.34,19.12,18.60,210,405,7109,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+83.428,34.41,19.11,20.14,210,405,8645,1,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+84.443,38.34,64.58,77.33,780,5001,13445,29,0,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+85.431,39.03,83.80,83.31,780,5001,22271,78,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+86.438,39.22,80.51,78.88,780,5001,22271,78,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+87.427,40.62,85.66,104.26,780,5001,22761,79,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+88.455,39.62,84.18,75.01,780,5001,22761,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+89.46,37.31,61.14,26.70,780,810,22761,1,30,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+90.456,35.88,24.86,24.95,210,810,22761,1,30,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+91.451,35.66,22.81,18.67,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+92.445,35.28,19.56,18.46,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+93.433,35.22,19.17,18.45,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+94.445,35.19,19.88,18.29,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+95.46,35.06,18.85,18.46,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+96.449,35.00,19.33,18.44,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+97.465,34.94,19.07,18.64,210,405,22761,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+98.458,34.91,19.35,20.30,210,405,22761,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+99.452,34.78,18.92,18.20,210,405,22761,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+100.445,34.78,19.42,18.55,210,405,22761,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+101.456,34.84,19.11,19.04,210,405,22761,1,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+102.46,34.72,19.53,18.45,210,405,22761,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+103.461,34.75,19.20,18.38,210,405,22761,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+104.45,34.84,19.28,18.53,210,405,22761,0,0,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+105.419,36.53,30.61,95.54,780,5001,22761,95,0,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+106.414,42.31,119.41,127.64,840,5001,22761,95,0,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+107.428,43.28,128.20,127.99,915,5001,22761,96,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+108.423,43.72,124.82,121.12,870,5001,22761,91,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+109.429,44.06,121.38,114.99,810,5001,22761,84,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+110.409,43.62,109.39,115.75,945,5001,22763,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+111.419,44.41,127.73,134.20,1185,5001,22763,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+112.419,48.03,175.50,216.14,1440,9501,22763,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+113.434,50.88,221.83,233.53,1680,9501,22763,99,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+114.443,54.59,250.09,295.03,1950,9501,22763,99,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+115.421,59.72,324.32,340.18,1875,9501,22763,98,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+116.461,48.66,255.65,79.68,780,5001,22763,1,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+117.452,44.91,78.46,77.42,780,5001,22763,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+118.444,43.84,75.74,73.76,210,5001,22763,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+119.461,43.44,73.75,73.53,210,5001,22763,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+120.455,43.28,73.70,73.68,210,5001,22763,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+121.461,43.25,73.63,73.71,210,5001,22763,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+122.445,39.84,32.94,25.96,210,810,22763,0,30,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+123.445,39.34,25.65,22.16,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+124.464,39.06,20.48,22.02,210,405,22763,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+125.454,38.62,19.96,19.89,210,405,22763,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+126.433,38.44,19.71,18.88,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+127.445,38.34,19.27,18.52,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+128.459,38.19,19.87,18.69,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+129.464,38.09,19.47,19.04,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+130.455,37.97,19.91,18.92,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+131.445,37.97,19.49,19.10,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+132.447,37.75,19.72,19.31,210,405,22763,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+133.46,37.59,19.24,20.47,210,405,22763,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+134.458,37.81,20.39,22.89,210,405,22773,4,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+135.468,37.44,20.24,18.60,210,405,22778,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+136.444,37.38,20.62,18.77,210,405,22778,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+137.444,37.34,19.57,18.82,210,405,22778,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+138.443,37.22,19.82,20.28,210,405,22778,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+139.458,37.12,19.51,18.93,210,405,22777,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+140.449,37.03,19.67,19.17,210,405,22776,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+141.46,36.94,19.31,21.45,210,405,22771,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+142.461,37.03,20.01,21.54,210,405,22771,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+143.433,36.84,19.92,22.09,210,405,22776,6,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+144.453,36.78,20.70,20.97,210,405,22776,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+145.445,36.72,19.59,18.52,210,405,22776,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+146.435,37.59,23.73,46.62,225,405,22775,100,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+147.436,43.44,108.32,121.35,780,5001,22775,93,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+148.43,44.50,122.52,117.77,780,5001,22770,79,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+149.423,45.22,124.09,125.24,780,5001,22777,94,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+150.427,44.94,120.56,124.08,780,5001,22775,88,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+151.428,45.50,115.64,133.53,900,5001,22775,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+152.432,46.97,141.73,149.30,1110,5001,22781,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+153.424,50.56,180.42,211.32,1350,9501,22780,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+154.422,52.59,221.96,234.65,1560,9501,22780,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+155.437,56.09,270.74,279.84,1740,9501,22779,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+156.432,60.03,314.21,348.09,1875,9501,22772,97,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+157.444,46.88,167.27,78.87,780,5001,22772,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+158.444,45.34,78.61,77.63,780,5001,22772,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+159.449,44.59,75.08,74.52,210,5001,22772,2,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+160.459,44.38,74.24,74.10,210,5001,22772,2,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+161.456,44.25,73.99,74.21,210,5001,22772,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+162.452,44.16,74.13,74.17,210,5001,22772,0,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+163.446,41.41,52.81,34.01,210,810,22772,0,30,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+164.446,40.44,27.69,26.84,210,810,22772,0,30,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+165.462,40.16,22.31,19.59,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+166.45,39.81,20.26,19.54,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+167.445,39.66,19.77,18.99,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+168.445,39.59,20.42,21.72,210,405,22772,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+169.458,39.31,19.57,19.68,210,405,22772,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+170.45,39.12,20.08,18.74,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+171.446,39.03,19.53,19.09,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+172.445,38.88,19.87,19.16,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+173.458,38.72,19.60,19.36,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+174.458,38.69,20.07,19.28,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+175.445,38.66,19.55,19.23,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+176.448,38.44,20.07,19.18,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+177.464,38.34,19.52,21.07,210,405,22772,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+178.458,38.44,19.68,19.38,210,405,22772,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+179.451,38.12,19.40,18.78,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+180.445,38.03,19.79,18.89,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+181.436,38.00,19.54,18.68,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+182.444,37.91,19.80,19.21,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+183.442,37.81,19.71,19.18,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+184.451,37.75,20.10,19.31,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+185.462,37.72,19.62,19.85,210,405,22772,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+186.46,37.59,19.99,21.14,210,405,22772,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+187.442,42.34,37.31,119.20,780,5001,22781,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+188.453,47.03,141.75,156.74,990,5001,22781,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+189.461,49.84,163.97,213.15,1290,9501,22781,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+190.444,55.31,225.41,321.28,1680,9501,22781,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+191.438,58.41,294.96,314.80,1860,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+192.441,58.50,306.00,284.19,1785,9501,22780,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+193.428,60.47,297.96,219.93,1800,9501,22783,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+194.445,61.22,298.35,270.08,1695,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+195.43,54.94,268.76,140.02,1815,9501,22781,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+196.438,61.50,227.71,318.78,1920,9501,22781,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+197.415,63.31,338.95,345.53,1860,9501,22780,97,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+198.428,64.09,334.70,346.64,1875,9501,22779,97,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+199.444,64.09,329.96,336.65,1875,9501,22779,97,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+200.436,64.16,324.26,341.45,1905,9501,22772,98,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+201.453,59.16,319.80,150.13,1875,9501,22772,4,31,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+202.445,51.31,91.87,80.01,780,5001,22772,0,32,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+203.451,50.16,77.90,75.95,210,5001,22772,2,32,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+204.458,49.59,75.89,75.87,210,5001,22772,2,33,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+205.448,49.25,75.76,75.68,210,5001,22772,0,33,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+206.452,49.06,75.88,75.84,210,5001,22772,0,32,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+207.443,47.47,67.47,32.72,210,810,22772,0,31,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+208.448,45.59,29.41,27.73,210,810,22772,0,31,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+209.45,45.16,27.14,20.99,210,405,22772,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+210.432,44.69,20.63,19.52,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+211.445,44.44,20.22,19.75,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+212.443,44.09,20.65,19.90,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+213.433,43.91,20.23,20.85,210,405,22772,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+214.433,43.84,20.81,21.51,210,405,22772,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+215.435,43.41,19.92,19.22,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+216.429,43.31,20.57,19.50,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+217.446,43.06,19.96,19.46,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+218.444,42.91,20.41,19.54,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+219.414,42.69,19.85,19.57,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+220.43,42.59,20.12,19.44,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+221.443,42.44,19.66,19.01,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+222.435,42.25,20.51,21.17,210,405,22772,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+223.429,42.09,20.04,20.18,210,405,22772,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+224.432,42.06,20.47,19.55,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+225.429,41.75,20.21,19.36,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+226.438,41.72,20.50,19.72,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+227.435,41.56,20.20,19.84,210,405,22772,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+228.413,41.47,21.55,19.83,210,405,22781,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+229.43,41.28,20.76,19.81,210,405,22781,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+230.432,41.19,20.37,19.33,210,405,22781,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+231.437,41.09,20.63,29.00,210,405,22781,38,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+232.434,48.12,92.14,157.18,870,5001,22780,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+233.425,52.34,161.49,181.38,1215,9501,22780,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+234.427,56.72,228.39,261.02,1590,9501,22783,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+235.441,63.47,325.87,344.36,1710,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+236.442,64.09,315.28,345.30,1725,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+237.428,64.41,331.83,347.44,1650,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+238.428,63.28,327.17,335.49,1740,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+239.44,63.97,314.18,309.59,1740,9501,22780,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+240.428,65.53,321.30,316.17,1785,9501,22781,100,32,P2,Not Active,Not Active,Active,0,0,0,Not Active
+241.428,66.44,315.74,315.49,1770,9501,22781,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+242.427,65.41,304.81,340.83,1770,9501,22783,100,34,P2,Not Active,Not Active,Active,0,0,0,Not Active
+243.427,65.56,309.02,358.17,1755,9501,22783,100,35,P2,Not Active,Not Active,Active,0,0,0,Not Active
+244.439,59.78,280.43,138.26,1800,9501,22783,100,36,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+245.413,63.78,186.29,345.88,1860,9501,22783,98,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+246.416,66.41,332.05,307.89,1890,9501,22783,98,37,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+247.429,67.69,319.57,339.67,1890,9501,22782,99,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+248.422,68.53,340.30,345.93,1860,9501,22777,98,38,P2,Not Active,Not Active,Active,0,0,0,Not Active
+249.418,67.47,327.36,297.67,1920,9501,22774,98,39,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+250.416,68.97,321.87,331.03,1905,9501,22774,99,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+251.43,56.44,156.09,80.25,780,5001,22774,0,41,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+252.463,54.81,79.62,78.77,210,5001,22774,0,42,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+253.444,53.94,77.57,77.28,210,5001,22774,0,43,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+254.46,53.62,77.37,77.31,210,5001,22774,0,43,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+255.454,53.09,77.29,77.42,210,5001,22774,0,43,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+256.464,50.66,50.99,31.73,210,810,22774,0,42,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+257.463,49.72,30.86,30.40,210,810,22774,1,41,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+258.454,49.09,25.04,26.81,210,405,22774,2,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+259.445,48.59,21.88,21.37,210,405,22774,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+260.45,48.34,21.96,23.48,210,405,22774,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+261.454,47.81,21.42,20.73,210,405,22774,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+262.462,47.72,21.48,24.08,210,405,22774,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+263.46,47.31,21.33,20.23,210,405,22774,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+264.451,47.12,21.57,24.19,210,405,22774,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+265.445,46.81,21.40,20.34,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+266.461,46.66,21.29,25.95,210,405,22774,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+267.458,46.56,21.97,28.61,210,405,22774,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+268.445,46.16,21.68,24.25,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+269.452,45.97,21.01,20.52,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+270.442,45.97,21.88,25.30,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+271.459,45.53,21.28,20.97,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+272.453,45.41,20.73,24.39,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+273.445,45.19,20.58,20.21,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+274.462,45.09,20.93,24.78,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+275.445,44.97,21.16,22.59,210,405,22774,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+276.445,44.72,21.34,26.06,210,405,22774,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+277.445,44.56,21.29,21.06,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+278.449,44.47,21.29,25.83,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+279.434,44.19,21.19,20.56,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+280.468,44.16,20.96,24.62,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+281.436,45.12,29.35,49.62,780,5001,22774,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+282.438,52.28,134.51,168.45,1020,5001,22774,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+283.432,55.41,168.59,207.52,1335,9501,22774,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+284.444,61.12,256.89,275.08,1740,9501,22774,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+285.435,64.62,301.61,333.96,1695,9501,22774,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+286.429,65.53,318.62,242.69,1635,9501,22774,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+287.445,65.62,303.96,338.11,1860,9501,22774,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+288.444,66.72,311.47,356.80,1740,9501,22774,100,32,P2,Not Active,Not Active,Active,0,0,0,Not Active
+289.441,65.53,301.79,312.35,1815,9501,22774,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+290.431,67.97,314.00,288.50,1620,9501,22774,100,34,P2,Not Active,Not Active,Active,0,0,0,Not Active
+291.447,66.91,313.95,331.15,1785,9501,22774,100,36,P2,Not Active,Not Active,Active,0,0,0,Not Active
+292.441,67.78,306.97,314.31,1755,9501,22774,100,38,P2,Not Active,Not Active,Active,0,0,0,Not Active
+293.433,69.53,324.32,364.18,1755,9501,22774,100,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+294.438,67.84,309.26,282.47,1815,9501,22774,100,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+295.429,68.88,310.39,294.47,1770,9501,22774,100,42,P2,Not Active,Not Active,Active,0,0,0,Not Active
+296.431,69.19,305.92,317.69,1740,9501,22774,100,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+297.436,66.06,300.90,308.54,1815,9501,22774,100,43,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+298.441,69.34,295.28,260.14,1740,9501,22774,100,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+299.434,69.44,311.65,280.73,1605,9501,22774,81,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+300.428,68.12,297.10,327.64,1815,9501,22774,100,45,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+301.431,69.34,306.65,291.95,1620,9501,22774,100,46,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+302.442,71.53,315.73,344.00,1680,9501,22774,100,46,P2,Not Active,Not Active,Active,0,0,0,Not Active
+303.452,70.22,306.29,260.19,1800,9501,22774,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+304.43,70.22,303.51,279.99,1635,9501,22774,100,47,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+305.427,72.31,311.54,362.71,1665,9501,22774,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+306.431,70.75,309.28,264.19,1755,9501,22774,100,49,P2,Not Active,Not Active,Active,0,0,0,Not Active
+307.444,71.56,297.70,322.30,1800,9501,22774,100,50,P2,Not Active,Not Active,Active,0,0,0,Not Active
+308.439,71.28,296.99,340.69,1650,9501,22774,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+309.442,64.16,201.29,175.47,1935,9501,22774,100,51,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+310.421,71.94,310.68,322.71,1890,9501,22774,99,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+311.437,72.69,333.82,332.05,1860,9501,22774,98,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+312.41,73.09,336.66,341.31,1845,9501,22774,97,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+313.436,70.94,333.38,287.84,1845,9501,22774,98,53,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+314.416,73.22,315.58,338.55,1815,9501,22774,98,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+315.449,61.25,226.26,84.73,780,5001,22774,0,54,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+316.438,59.00,82.01,79.69,780,5001,22774,0,55,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+317.454,57.97,79.01,78.20,210,5001,22774,0,55,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+318.445,57.50,78.25,78.19,210,5001,22774,0,55,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+319.462,56.88,78.14,78.06,210,5001,22774,2,54,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+320.436,56.44,78.12,78.20,210,5001,22774,2,53,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+321.456,56.25,73.47,78.87,780,5001,22774,0,52,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+322.441,55.84,78.88,78.84,780,5001,22774,0,51,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+323.452,53.28,58.17,30.69,210,810,22774,0,49,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+324.443,52.31,24.91,21.42,210,405,22774,0,48,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+325.453,51.62,22.58,21.03,210,405,22774,0,46,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+326.437,51.22,21.89,21.22,210,405,22774,0,44,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+327.462,50.81,22.62,21.25,210,405,22774,0,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+328.461,50.50,22.69,23.92,210,405,22774,2,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+329.45,50.19,22.91,22.43,210,405,22774,1,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+330.45,49.75,21.94,20.94,210,405,22774,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+331.443,49.53,21.79,20.71,210,405,22774,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+332.445,49.16,21.19,20.37,210,405,22774,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+333.459,49.00,21.25,20.25,210,405,22774,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+334.458,48.84,20.95,20.17,210,405,22774,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+335.456,48.47,21.15,20.39,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+336.462,48.34,20.84,20.64,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+337.46,48.16,21.32,21.90,210,405,22774,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+338.463,48.00,20.68,20.53,210,405,22774,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+339.445,47.72,21.27,20.27,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+340.469,47.53,20.65,20.18,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+341.461,47.47,21.11,20.27,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+342.458,47.16,20.52,20.51,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+343.452,47.06,21.01,19.89,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+344.445,46.97,20.69,19.80,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+345.445,46.75,22.05,21.09,210,405,22774,5,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+346.435,52.03,79.05,130.78,870,5001,22774,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+347.432,55.94,158.98,189.77,1155,5001,22774,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+348.442,59.09,208.28,184.20,1500,9501,22774,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+349.439,65.09,287.63,318.40,1680,9501,22774,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+350.446,63.44,317.20,269.92,1620,9501,22774,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+351.436,63.81,310.77,302.07,1665,9501,22774,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+352.448,67.44,317.36,327.70,1770,9501,22774,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+353.445,68.62,321.80,311.02,1815,9501,22774,100,36,P2,Not Active,Not Active,Active,0,0,0,Not Active
+354.445,69.59,322.38,365.16,1605,9501,22774,100,38,P2,Not Active,Not Active,Active,0,0,0,Not Active
+355.437,68.72,300.84,304.92,1815,9501,22774,100,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+356.432,70.97,333.18,334.25,1665,9501,22774,100,42,P2,Not Active,Not Active,Active,0,0,0,Not Active
+357.431,70.25,316.83,267.61,1710,9501,22774,100,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+358.447,71.94,321.83,304.00,1755,9501,22774,89,45,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+359.432,71.88,337.03,324.02,1740,9501,22774,100,46,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+360.432,71.56,324.50,324.20,1710,9501,22774,100,48,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+361.437,71.91,326.05,332.79,1725,9501,22774,100,49,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+362.45,72.22,322.77,297.32,1725,9501,22774,100,50,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+363.43,72.44,308.96,314.49,1755,9501,22774,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+364.434,72.66,325.56,342.91,1605,9501,22774,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+365.434,73.47,332.03,325.93,1725,9501,22774,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+366.429,73.47,317.31,335.04,1680,9501,22774,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+367.441,73.34,322.88,337.88,1650,9501,22774,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+368.434,74.09,327.95,336.66,1710,9501,22774,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+369.437,73.47,318.64,336.98,1650,9501,22774,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+370.438,72.44,328.38,290.99,1650,9501,22774,95,55,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+371.427,74.91,334.20,317.19,1725,9501,22774,100,55,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+372.442,74.06,319.17,283.64,1770,9501,22774,100,56,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+373.435,75.84,325.43,337.08,1635,9501,22774,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+374.43,75.19,338.57,319.08,1620,9501,22774,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+375.444,75.53,318.98,331.39,1635,9501,22774,100,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+376.464,76.34,327.45,364.72,1620,9501,22774,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+377.433,75.00,327.48,393.46,1485,9501,22774,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+378.431,74.84,326.71,362.81,1590,9501,22774,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+379.434,74.53,324.43,309.43,1755,9501,22774,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+380.444,73.72,320.20,355.07,1800,9501,22774,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+381.434,73.72,321.62,263.10,1590,9501,22774,100,60,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+382.43,73.75,319.68,253.37,1785,9501,22774,100,61,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+383.446,74.78,323.69,322.07,1740,9501,22774,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+384.428,75.53,333.76,344.53,1740,9501,22774,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+385.46,76.16,328.50,309.80,1785,9501,22774,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+386.438,75.81,329.58,302.52,1740,9501,22774,100,62,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+387.435,74.75,331.59,313.98,1710,9501,22774,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+388.435,75.78,323.51,328.12,1680,9501,22774,100,62,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+389.452,76.25,326.47,339.36,1695,9501,22774,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+390.443,76.06,337.10,335.67,1650,9501,22774,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+391.434,76.78,318.65,381.54,1515,9501,22774,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+392.428,73.62,317.66,324.56,1740,9501,22774,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+393.427,75.19,323.42,346.08,1800,9501,22774,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+394.429,75.88,323.02,292.51,1785,9501,22774,100,64,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+395.434,74.91,316.91,335.72,1740,9501,22774,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+396.433,66.84,268.05,134.80,1575,9501,22774,100,64,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+397.445,71.72,189.02,340.12,1905,9501,22774,99,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+398.427,75.03,331.57,337.61,1860,9501,22774,98,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+399.439,74.91,333.58,343.16,1845,9501,22774,98,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+400.435,75.06,328.77,337.72,1875,9501,22774,98,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+401.44,75.31,335.36,327.74,1875,9501,22774,98,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+402.439,75.97,332.49,334.24,1845,9501,22774,99,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+403.461,62.88,174.31,85.71,780,5001,22774,0,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+404.459,60.94,85.23,82.88,780,5001,22774,0,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+405.429,59.91,79.80,78.78,210,5001,22774,0,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+406.447,59.25,78.77,78.58,210,5001,22774,0,64,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+407.439,58.66,78.70,78.57,210,5001,22774,0,63,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+408.457,56.66,66.52,37.93,210,810,22774,0,61,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+409.447,55.22,33.63,34.22,210,810,22774,2,59,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+410.446,54.59,29.63,24.93,210,405,22774,0,57,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+411.45,53.88,24.95,23.62,210,405,22774,0,54,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+412.455,53.41,24.26,22.99,210,405,22774,0,51,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+413.437,53.06,23.62,22.10,210,405,22774,0,48,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+414.451,52.47,22.96,21.85,210,405,22774,0,46,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+415.451,52.09,23.06,22.06,210,405,22774,0,43,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+416.414,51.78,22.52,21.39,210,405,22774,0,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+417.447,51.50,24.27,23.75,210,405,22783,3,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+418.436,51.09,22.22,24.39,210,405,22783,2,38,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+419.445,50.81,22.41,21.30,210,405,22783,0,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+420.459,50.50,22.03,21.34,210,405,22783,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+421.442,50.34,22.05,20.94,210,405,22778,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+422.458,50.03,21.97,20.72,210,405,22784,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+423.445,49.81,22.08,20.92,210,405,22784,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+424.461,49.69,21.98,21.29,210,405,22783,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+425.424,49.50,22.17,22.73,210,405,22783,1,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+426.439,49.25,21.66,22.53,210,405,22782,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+427.434,49.09,22.47,22.36,210,405,22781,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+428.444,48.97,20.77,20.23,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+429.448,48.66,21.26,20.01,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+430.453,48.53,20.82,20.13,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+431.449,48.50,21.55,20.33,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+432.432,48.22,21.05,20.55,210,405,22774,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+433.445,48.12,22.39,21.35,210,405,22774,5,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+434.441,48.88,25.53,46.89,210,405,22774,100,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+435.433,56.12,133.54,171.34,975,5001,22774,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+436.457,59.38,176.23,187.24,1290,9501,22774,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+437.432,63.94,248.05,295.62,1650,9501,22774,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+438.444,68.84,317.61,353.71,1695,9501,22774,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+439.438,68.03,327.56,306.76,1785,9501,22774,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+440.431,65.91,319.50,312.27,1815,9501,22774,100,34,P2,Not Active,Not Active,Active,0,0,0,Not Active
+441.432,66.06,309.80,264.28,1620,9501,22774,100,37,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+442.43,67.50,313.53,369.74,1710,9501,22774,100,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+443.439,67.09,303.81,264.76,1575,9501,22774,100,42,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+444.432,70.44,323.80,322.89,1755,9501,22774,100,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+445.428,71.06,323.25,355.23,1650,9501,22774,100,45,P2,Not Active,Not Active,Active,0,0,0,Not Active
+446.445,70.03,301.45,190.12,1620,9501,22774,100,46,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+447.441,72.59,324.35,365.70,1800,9501,22774,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+448.437,71.06,334.06,354.86,1815,9501,22774,100,49,P2,Not Active,Not Active,Active,0,0,0,Not Active
+449.435,71.06,327.47,342.01,1800,9501,22774,100,50,P2,Not Active,Not Active,Active,0,0,0,Not Active
+450.434,72.75,329.49,292.58,1650,9501,22774,100,51,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+451.444,74.44,328.28,362.07,1545,9501,22774,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+452.441,74.44,325.47,359.97,1545,9501,22774,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+453.432,72.94,316.40,316.15,1830,9501,22774,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+454.435,71.84,336.27,388.42,1650,9501,22774,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+455.443,75.06,325.10,382.55,1575,9501,22774,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+456.446,74.53,331.05,386.71,1635,9501,22774,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+457.436,72.41,319.75,382.58,1590,9501,22774,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+458.441,75.56,320.27,348.45,1515,9501,22774,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+459.433,74.19,327.79,352.80,1635,9501,22774,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+460.442,72.59,319.05,341.13,1770,9501,22774,100,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+461.442,74.34,325.96,286.66,1695,9501,22774,100,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+462.429,75.03,329.68,314.73,1665,9501,22774,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+463.444,75.56,316.70,339.65,1605,9501,22774,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+464.429,75.41,332.65,354.37,1740,9501,22774,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+465.444,73.56,331.36,308.67,1665,9501,22774,100,60,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+466.437,75.50,331.05,319.70,1755,9501,22774,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+467.437,76.03,325.32,271.96,1800,9501,22774,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+468.428,74.88,321.46,353.88,1755,9501,22774,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+469.445,74.84,318.70,264.57,1695,9501,22774,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+470.433,75.53,324.01,359.98,1635,9501,22774,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+471.429,75.25,324.67,319.86,1605,9501,22774,100,63,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+472.431,76.53,336.63,326.68,1695,9501,22774,100,63,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+473.458,76.75,332.27,328.77,1635,9501,22774,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+474.442,76.47,335.82,325.19,1755,9501,22774,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+475.452,76.34,324.25,331.02,1680,9501,22774,100,64,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+476.434,75.88,315.30,354.29,1725,9501,22774,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+477.46,76.25,324.29,371.82,1605,9501,22774,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+478.439,73.50,326.18,286.02,1620,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+479.442,74.19,319.57,341.92,1725,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+480.429,74.28,326.77,258.51,1770,9501,22774,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+481.449,76.78,327.29,352.01,1740,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+482.437,73.97,314.79,175.73,1620,9501,22774,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+483.444,75.88,312.26,304.10,1725,9501,22774,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+484.432,77.72,323.65,368.26,1620,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+485.431,77.44,332.86,356.78,1545,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+486.445,76.75,343.38,326.97,1695,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+487.444,75.97,334.04,327.34,1620,9501,22774,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+488.433,75.69,328.33,314.34,1725,9501,22774,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+489.429,78.12,342.76,325.02,1770,9501,22774,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+490.43,77.00,333.46,337.81,1815,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+491.44,78.09,334.49,330.82,1740,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+492.445,75.62,333.44,290.79,1620,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+493.436,76.25,322.92,351.57,1740,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+494.435,76.94,327.99,309.78,1665,9501,22774,100,67,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+495.441,77.00,327.19,337.90,1665,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+496.444,77.19,318.41,371.41,1500,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+497.438,76.22,318.83,308.46,1710,9501,22774,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+498.446,75.00,300.24,358.10,1725,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+499.444,77.81,330.37,341.43,1725,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+500.434,76.91,331.37,328.04,1695,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+501.438,76.97,327.62,343.31,1695,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+502.434,78.00,330.06,379.89,1485,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+503.43,77.62,329.48,349.48,1710,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+504.441,76.03,325.45,304.70,1695,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+505.437,78.31,338.43,343.90,1605,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+506.433,77.12,335.94,301.46,1725,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+507.439,77.91,325.54,326.05,1725,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+508.445,76.56,332.39,234.47,1590,9501,22774,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+509.432,77.53,331.43,331.89,1680,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+510.445,79.28,319.96,381.73,1485,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+511.444,77.50,327.49,367.68,1695,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+512.435,76.72,317.90,333.87,1620,9501,22774,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+513.442,77.44,332.32,314.06,1770,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+514.436,76.31,333.66,335.61,1650,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+515.429,77.75,327.15,345.19,1605,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+516.429,77.56,320.50,349.69,1695,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+517.441,76.22,319.67,235.52,1635,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+518.439,77.31,325.16,314.62,1695,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+519.437,76.75,323.54,252.56,1590,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+520.433,76.97,320.67,362.62,1590,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+521.445,77.47,323.24,351.09,1710,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+522.425,77.12,329.57,344.46,1725,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+523.44,76.62,331.73,285.33,1710,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+524.433,75.69,314.99,257.22,1680,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+525.432,77.22,329.42,338.67,1710,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+526.431,77.47,341.90,340.92,1590,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+527.447,76.56,291.59,304.16,1710,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+528.433,78.50,341.55,351.23,1620,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+529.444,76.75,340.28,353.05,1770,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+530.445,77.69,336.22,310.10,1605,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+531.443,78.06,327.52,379.21,1515,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+532.459,77.53,338.98,299.12,1650,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+533.431,76.00,322.32,231.18,1695,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+534.429,76.44,326.70,338.29,1590,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+535.442,73.47,329.59,271.78,1650,9501,22774,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+536.438,77.88,323.46,383.51,1605,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+537.437,78.38,338.53,351.81,1695,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+538.436,75.28,327.78,334.53,1695,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+539.427,76.88,325.69,303.38,1680,9501,22774,100,70,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+540.445,76.97,329.66,356.50,1635,9501,22774,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+541.434,77.34,337.98,329.60,1665,9501,22774,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+542.415,67.44,180.59,161.99,1905,9501,22774,100,70,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+543.425,76.66,296.93,341.44,1875,9501,22774,99,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+544.419,77.03,344.07,353.32,1800,9501,22774,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+545.418,77.00,340.91,336.32,1845,9501,22774,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+546.431,77.44,339.53,332.64,1815,9501,22774,98,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+547.427,77.16,335.46,331.99,1875,9501,22774,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+548.429,77.22,338.28,330.79,1815,9501,22774,98,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+549.46,64.56,200.43,88.28,780,5001,22774,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+550.438,62.41,88.61,85.85,780,5001,22774,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+551.457,60.94,82.24,81.00,210,5001,22774,2,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+552.443,60.34,80.66,80.17,210,5001,22774,0,69,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+553.461,59.72,79.71,79.64,210,5001,22774,0,67,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+554.456,59.12,79.46,79.22,210,5001,22774,1,66,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+555.455,56.56,48.39,34.71,210,810,22774,2,63,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+556.43,55.81,33.91,32.38,210,810,22774,0,61,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+557.457,55.00,27.69,25.03,210,405,22783,0,58,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+558.423,54.47,25.82,25.06,210,405,22783,0,55,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+559.437,54.09,25.34,24.45,210,405,22783,0,52,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+560.434,53.53,24.58,23.64,210,405,22783,0,49,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+561.461,53.09,23.33,23.22,210,405,22778,0,47,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+562.457,52.72,23.63,23.29,210,405,22782,0,45,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+563.454,52.44,23.39,24.08,210,405,22783,1,42,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+564.439,52.03,23.15,24.17,210,405,22783,2,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+565.433,51.78,22.92,22.27,210,405,22783,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+566.462,51.53,22.58,21.24,210,405,22783,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+567.453,51.16,22.39,21.42,210,405,22783,0,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+568.445,51.00,23.24,21.77,210,405,22783,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+569.452,50.88,23.21,25.00,210,405,22783,3,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+570.457,50.59,24.08,21.72,210,405,22780,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+571.459,50.34,22.21,23.11,210,405,22782,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+572.459,50.16,22.60,23.32,210,405,22782,2,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+573.454,50.00,21.60,21.50,210,405,22781,2,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+574.436,49.81,22.12,23.04,210,405,22781,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+575.444,49.53,21.58,22.26,210,405,22781,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+576.46,49.56,21.96,21.35,210,405,22780,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+577.445,49.28,22.27,21.20,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+578.448,49.12,22.22,21.13,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+579.447,49.28,22.60,23.43,210,405,22773,8,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+580.447,48.88,23.44,23.62,210,405,22773,10,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+581.435,48.78,22.93,21.14,210,405,22773,3,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+582.432,55.53,92.47,151.08,855,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+583.461,57.72,158.32,172.03,1110,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+584.442,60.12,201.82,211.83,1440,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+585.442,64.38,255.37,351.17,1785,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+586.425,66.66,312.31,352.93,1770,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+587.443,69.44,306.83,318.59,1725,9501,22773,100,32,P2,Not Active,Not Active,Active,0,0,0,Not Active
+588.434,68.16,315.33,291.33,1785,9501,22773,100,34,P2,Not Active,Not Active,Active,0,0,0,Not Active
+589.445,69.91,320.25,327.37,1755,9501,22773,100,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+590.445,71.09,312.82,346.37,1650,9501,22773,100,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+591.447,71.03,307.01,260.63,1830,9501,22773,100,42,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+592.425,68.81,303.41,315.97,1785,9501,22773,100,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+593.434,71.91,315.66,278.02,1815,9501,22773,100,46,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+594.43,70.34,306.25,338.26,1575,9501,22773,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+595.43,71.91,307.79,256.93,1830,9501,22773,100,49,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+596.463,66.25,279.09,148.99,1800,9501,22773,90,50,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+597.443,70.62,228.32,327.77,1905,9501,22773,99,51,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+598.418,72.78,336.11,332.13,1875,9501,22773,97,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+599.431,73.56,339.73,348.64,1830,9501,22773,98,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+600.43,73.47,344.41,345.23,1830,9501,22773,98,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+601.429,73.28,336.91,350.12,1845,9501,22773,98,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+602.44,73.69,328.96,329.23,1890,9501,22773,98,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+603.429,61.78,204.81,84.36,780,5001,22773,0,55,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+604.446,59.59,82.53,80.11,780,5001,22773,0,56,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+605.425,58.62,78.91,78.36,210,5001,22773,0,56,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+606.452,57.97,78.35,78.27,210,5001,22773,0,56,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+607.46,57.50,78.32,78.31,210,5001,22773,0,56,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+608.433,57.09,78.26,78.20,210,5001,22773,0,55,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+609.458,54.53,42.90,33.17,210,810,22773,2,54,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+610.463,53.66,32.17,32.21,210,405,22773,2,52,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+611.457,53.12,24.52,22.38,210,405,22773,0,50,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+612.452,52.72,23.60,22.08,210,405,22773,0,47,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+613.446,52.12,22.83,22.29,210,405,22773,0,45,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+614.444,51.81,22.87,21.63,210,405,22773,0,43,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+615.459,51.53,22.41,21.76,210,405,22773,0,40,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+616.461,51.09,22.34,21.53,210,405,22773,0,38,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+617.434,50.88,21.73,21.23,210,405,22773,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+618.464,50.59,22.02,23.18,210,405,22773,2,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+619.475,50.31,21.62,21.77,210,405,22773,1,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+620.458,50.03,22.76,20.53,210,405,22773,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+621.452,49.81,21.55,20.68,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+622.452,49.69,21.88,20.89,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+623.456,49.38,21.36,20.71,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+624.464,49.25,21.65,21.02,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+625.46,49.16,21.15,20.51,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+626.452,48.88,21.23,20.28,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+627.43,48.72,20.75,21.62,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+628.462,48.59,21.17,21.30,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+629.453,48.44,20.90,19.89,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+630.449,48.25,21.27,20.42,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+631.446,48.12,21.02,20.46,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+632.447,48.09,21.39,20.61,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+633.43,47.88,21.94,21.96,210,405,22773,7,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+634.436,55.31,114.96,150.01,975,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+635.45,58.38,170.27,211.27,1290,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+636.446,64.09,239.73,313.91,1650,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+637.44,64.50,303.64,244.69,1770,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+638.434,68.75,313.15,363.07,1815,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+639.428,68.91,325.46,314.25,1755,9501,22773,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+640.435,69.22,315.25,338.33,1740,9501,22773,100,36,P2,Not Active,Not Active,Active,0,0,0,Not Active
+641.436,67.78,314.51,299.81,1710,9501,22781,100,38,P2,Not Active,Not Active,Active,0,0,0,Not Active
+642.412,70.16,326.27,356.69,1665,9501,22782,100,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+643.456,70.34,334.88,335.42,1800,9501,22782,100,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+644.442,72.12,331.52,364.46,1650,9501,22782,100,45,P2,Not Active,Not Active,Active,0,0,0,Not Active
+645.445,70.31,325.65,290.80,1815,9501,22782,100,47,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+646.439,72.59,321.70,359.73,1635,9501,22782,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+647.433,72.12,319.33,323.09,1755,9501,22782,100,49,P2,Not Active,Not Active,Active,0,0,0,Not Active
+648.43,72.31,311.88,350.99,1680,9501,22781,100,50,P2,Not Active,Not Active,Active,0,0,0,Not Active
+649.427,69.53,324.36,301.64,1740,9501,22781,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+650.427,71.62,295.18,253.12,1665,9501,22782,100,52,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+651.434,73.94,312.57,303.13,1770,9501,22782,99,52,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+652.447,70.66,324.12,268.76,1740,9501,22781,100,53,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+653.429,72.66,305.32,296.13,1695,9501,22781,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+654.442,74.97,305.77,308.64,1560,9501,22781,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+655.436,74.81,321.44,343.95,1650,9501,22776,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+656.43,74.62,317.24,312.25,1680,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+657.429,74.53,319.39,369.53,1605,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+658.428,70.88,310.76,223.20,1785,9501,22773,100,56,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+659.446,73.53,292.15,312.40,1695,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+660.438,64.97,234.28,148.75,1905,9501,22773,100,57,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+661.432,73.88,269.48,318.88,1860,9501,22773,99,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+662.426,74.50,333.42,312.04,1845,9501,22773,98,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+663.442,74.75,333.77,321.72,1890,9501,22773,98,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+664.422,75.03,332.04,332.83,1860,9501,22773,98,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+665.421,74.88,340.55,339.96,1815,9501,22773,98,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+666.447,62.72,229.07,84.97,780,5001,22773,0,59,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+667.444,60.44,84.06,81.62,780,5001,22773,0,60,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+668.458,59.47,79.45,78.54,240,5001,22773,0,60,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+669.452,58.88,78.57,78.40,210,5001,22773,0,60,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+670.455,58.28,78.43,78.45,210,5001,22773,1,59,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+671.46,57.81,78.35,78.32,210,5001,22773,1,58,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+672.452,55.16,43.43,32.19,210,810,22773,1,56,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+673.449,54.44,32.17,31.91,210,405,22773,0,55,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+674.413,53.75,26.68,23.96,210,405,22781,0,52,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+675.442,53.25,24.60,23.66,210,405,22782,0,50,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+676.437,52.84,24.34,22.79,210,405,22782,0,47,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+677.463,52.31,22.67,22.46,210,405,22782,0,45,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+678.452,51.97,22.71,21.91,210,405,22782,0,43,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+679.444,51.69,22.16,23.97,210,405,22781,1,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+680.463,51.28,22.99,24.29,210,405,22784,3,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+681.46,50.97,22.10,21.39,210,405,22781,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+682.461,50.72,23.54,21.33,210,405,22781,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+683.452,50.44,22.02,21.37,210,405,22781,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+684.448,50.12,22.19,21.14,210,405,22777,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+685.453,49.94,21.92,21.13,210,405,22777,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+686.463,49.84,21.79,20.89,210,405,22776,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+687.449,49.53,21.19,20.35,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+688.464,49.38,22.18,22.42,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+689.445,49.31,20.98,21.72,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+690.458,48.94,21.33,20.40,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+691.443,48.81,20.86,20.36,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+692.465,48.72,21.38,20.78,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+693.464,48.50,21.10,20.40,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+694.425,48.50,21.50,20.98,210,405,22781,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+695.437,48.22,22.49,20.15,210,405,22782,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+696.445,48.28,23.49,23.60,210,405,22782,8,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+697.427,53.50,70.07,131.96,870,5001,22782,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+698.445,57.44,157.02,157.26,1155,5001,22781,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+699.453,61.94,210.86,248.78,1515,9501,22781,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+700.43,66.81,295.34,305.40,1815,9501,22781,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+701.428,67.34,312.64,264.72,1800,9501,22781,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+702.446,68.72,314.45,335.73,1605,9501,22781,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+703.444,70.97,326.40,339.52,1665,9501,22781,100,35,P2,Not Active,Not Active,Active,0,0,0,Not Active
+704.442,68.84,324.06,362.03,1770,9501,22781,100,38,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+705.432,69.69,318.87,231.35,1680,9501,22781,100,41,P2,Not Active,Not Active,Active,0,0,0,Not Active
+706.434,70.81,311.03,308.51,1755,9501,22777,100,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+707.445,70.38,328.53,301.29,1800,9501,22776,100,45,P2,Not Active,Not Active,Active,0,0,0,Not Active
+708.44,70.69,324.02,316.81,1755,9501,22773,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+709.43,72.66,325.73,331.39,1770,9501,22773,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+710.429,73.19,321.70,282.85,1755,9501,22773,100,50,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+711.441,72.06,320.68,340.43,1695,9501,22773,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+712.433,72.56,325.77,326.08,1665,9501,22773,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+713.445,72.09,319.40,353.74,1725,9501,22773,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+714.432,73.81,329.80,297.61,1800,9501,22773,100,54,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+715.444,74.38,322.54,292.20,1785,9501,22773,100,54,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+716.442,73.62,324.59,366.66,1620,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+717.435,74.59,321.34,276.62,1815,9501,22773,100,56,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+718.433,74.88,330.22,310.63,1725,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+719.428,72.00,313.10,287.04,1650,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+720.432,73.53,318.29,303.34,1725,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+721.431,75.00,325.61,358.64,1620,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+722.453,76.47,342.17,349.64,1605,9501,22773,100,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+723.445,75.78,331.41,344.40,1725,9501,22773,100,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+724.445,76.22,338.02,314.30,1800,9501,22773,100,59,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+725.445,74.75,318.53,307.73,1770,9501,22773,100,60,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+726.454,75.62,331.54,333.89,1650,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+727.433,75.22,319.88,353.16,1710,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+728.454,74.88,334.86,329.27,1725,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+729.427,76.09,328.46,351.25,1680,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+730.444,74.84,318.52,279.10,1725,9501,22773,100,62,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+731.442,76.25,336.33,352.06,1665,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+732.438,76.94,330.10,362.93,1635,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+733.463,75.88,333.67,306.72,1590,9501,22773,100,63,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+734.44,75.44,329.64,280.88,1710,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+735.455,76.50,326.03,317.00,1680,9501,22773,100,64,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+736.43,76.12,329.55,335.32,1605,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+737.432,76.75,337.63,328.59,1605,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+738.433,76.97,333.89,325.20,1620,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+739.444,77.88,332.33,325.99,1620,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+740.429,76.56,319.19,354.91,1725,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+741.432,75.75,329.61,334.78,1725,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+742.445,76.19,322.65,288.86,1800,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+743.441,75.62,324.93,267.68,1755,9501,22773,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+744.44,75.94,318.99,331.57,1710,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+745.429,75.50,322.95,288.81,1560,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+746.441,69.09,283.94,138.59,1515,9501,22773,100,66,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+747.433,71.09,174.09,301.50,1905,9501,22773,98,66,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+748.417,76.12,325.95,348.49,1890,9501,22773,98,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+749.435,76.25,342.02,346.64,1785,9501,22773,97,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+750.429,76.75,340.82,344.31,1830,9501,22773,98,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+751.437,76.62,327.25,346.62,1845,9501,22773,99,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+752.439,73.59,321.06,290.37,1755,9501,22773,97,66,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+753.445,64.00,205.68,89.83,780,5001,22773,0,66,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+754.454,61.53,86.44,83.95,780,5001,22773,0,66,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+755.429,60.50,80.98,79.28,210,5001,22773,0,66,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+756.462,59.66,79.14,78.91,210,5001,22773,0,66,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+757.461,59.09,78.79,78.56,210,5001,22773,0,64,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+758.444,58.69,78.61,78.49,210,5001,22773,0,63,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+759.451,55.81,38.53,32.14,210,810,22773,0,61,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+760.451,55.19,32.27,28.65,210,405,22773,2,58,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+761.459,54.47,25.43,26.17,210,405,22773,2,56,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+762.455,54.12,25.86,24.09,210,405,22773,0,53,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+763.446,53.44,23.88,23.01,210,405,22773,0,50,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+764.448,53.00,23.80,22.27,210,405,22773,0,47,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+765.463,52.69,22.96,22.24,210,405,22773,0,45,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+766.45,52.19,22.97,21.59,210,405,22773,0,43,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+767.436,51.88,22.37,21.44,210,405,22773,0,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+768.444,51.69,22.84,22.50,210,405,22773,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+769.459,51.25,22.12,23.44,210,405,22773,2,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+770.454,50.97,22.37,22.45,210,405,22773,1,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+771.448,50.72,21.91,21.41,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+772.459,50.44,22.12,21.36,210,405,22773,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+773.45,50.25,21.71,21.06,210,405,22773,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+774.458,50.03,22.20,21.07,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+775.458,49.88,21.77,20.70,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+776.451,49.66,22.01,20.78,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+777.449,49.50,21.48,21.93,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+778.442,49.38,21.72,22.46,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+779.452,49.12,22.21,21.16,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+780.447,49.00,21.80,21.58,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+781.447,48.91,21.04,20.81,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+782.461,48.62,21.43,20.49,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+783.432,48.50,20.81,20.67,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+784.438,48.41,22.71,21.36,210,405,22773,5,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+785.43,53.56,80.11,130.80,870,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+786.428,58.06,159.59,188.74,1155,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+787.459,61.91,210.54,235.64,1500,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+788.436,67.19,300.40,294.86,1710,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+789.435,69.84,325.05,339.13,1605,9501,22773,99,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+790.443,69.59,318.83,357.14,1635,9501,22773,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+791.433,71.22,332.44,343.13,1665,9501,22773,100,36,P2,Not Active,Not Active,Active,0,0,0,Not Active
+792.441,70.00,325.74,284.23,1725,9501,22773,100,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+793.459,70.34,326.84,237.37,1620,9501,22773,100,42,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+794.426,71.50,308.77,324.43,1620,9501,22773,100,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+795.445,72.03,321.72,371.12,1680,9501,22773,100,46,P2,Not Active,Not Active,Active,0,0,0,Not Active
+796.445,71.41,320.11,297.33,1740,9501,22773,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+797.438,71.38,319.27,321.92,1680,9501,22773,100,49,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+798.434,72.97,325.01,325.34,1755,9501,22773,100,50,P2,Not Active,Not Active,Active,0,0,0,Not Active
+799.445,74.41,335.42,343.02,1620,9501,22773,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+800.433,71.09,332.64,355.71,1800,9501,22773,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+801.43,71.97,325.57,354.06,1770,9501,22773,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+802.437,73.44,315.83,329.99,1785,9501,22773,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+803.442,74.22,321.36,325.88,1620,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+804.442,74.69,341.85,356.26,1755,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+805.434,74.78,328.14,331.96,1665,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+806.436,75.06,331.56,350.83,1755,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+807.43,71.78,325.92,308.65,1770,9501,22773,100,58,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+808.431,75.31,322.42,354.18,1635,9501,22773,100,58,P2,Not Active,Not Active,Active,0,0,0,Not Active
+809.44,74.66,329.79,338.51,1785,9501,22773,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+810.448,75.31,334.05,329.46,1725,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+811.428,75.22,329.15,321.58,1770,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+812.436,76.06,329.92,320.05,1755,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+813.445,75.09,321.77,325.45,1740,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+814.443,75.88,332.07,322.70,1740,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+815.429,75.06,321.89,290.06,1695,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+816.431,73.09,322.12,334.13,1710,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+817.446,76.12,320.54,321.01,1650,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+818.436,76.44,330.05,350.65,1710,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+819.443,76.00,325.09,368.89,1695,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+820.434,75.84,324.54,318.57,1665,9501,22773,100,64,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+821.442,75.66,323.10,310.47,1605,9501,22773,100,64,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+822.439,76.56,328.94,341.19,1740,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+823.435,76.53,333.33,325.45,1785,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+824.448,76.88,334.20,385.26,1605,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+825.445,76.91,326.10,359.87,1575,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+826.446,77.19,339.06,338.73,1725,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+827.445,76.19,326.76,303.07,1725,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+828.439,76.38,328.65,316.24,1755,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+829.434,75.34,322.48,304.11,1785,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+830.445,78.03,336.77,342.28,1605,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+831.435,77.16,327.31,321.93,1770,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+832.436,76.47,318.49,342.68,1785,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+833.429,75.91,322.32,347.10,1740,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+834.432,75.50,330.72,323.98,1575,9501,22773,100,66,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+835.443,77.00,331.51,296.19,1710,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+836.443,77.75,318.12,375.93,1575,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+837.437,77.38,327.58,318.92,1710,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+838.439,75.47,316.40,232.33,1665,9501,22773,100,67,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+839.437,76.22,319.43,289.99,1740,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+840.442,77.00,316.37,316.52,1665,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+841.436,78.06,329.71,351.04,1680,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+842.43,76.53,332.10,294.82,1665,9501,22773,100,67,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+843.428,76.91,321.40,370.75,1605,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+844.428,77.62,321.45,365.98,1710,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+845.438,75.38,326.62,331.37,1710,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+846.43,75.81,326.57,320.42,1770,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+847.431,76.78,327.62,296.07,1725,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+848.445,74.78,317.20,279.14,1500,9501,22773,100,67,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+849.439,77.31,316.47,334.29,1695,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+850.439,77.66,332.78,382.37,1620,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+851.435,77.50,323.65,357.43,1710,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+852.429,76.03,336.66,351.38,1710,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+853.444,76.53,324.79,334.14,1710,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+854.439,76.34,322.49,326.06,1665,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+855.457,77.72,329.18,316.00,1605,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+856.432,77.03,327.73,371.44,1605,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+857.444,78.94,332.06,356.44,1485,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+858.442,77.50,325.61,293.75,1710,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+859.424,73.12,324.48,287.58,1755,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+860.434,77.22,324.00,268.15,1680,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+861.444,76.62,324.40,301.74,1710,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+862.446,76.12,325.34,331.52,1665,9501,22773,70,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+863.46,79.00,324.87,333.95,1590,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+864.429,78.28,341.19,352.68,1695,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+865.438,77.47,320.65,282.03,1785,9501,22773,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+866.431,77.47,337.54,349.01,1650,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+867.442,75.34,331.47,253.66,1710,9501,22773,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+868.43,77.84,330.67,340.54,1635,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+869.445,77.75,329.77,338.38,1650,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+870.443,78.06,319.97,351.80,1695,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+871.444,76.84,321.32,339.69,1665,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+872.442,75.94,329.85,330.64,1665,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+873.433,77.81,330.67,342.60,1665,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+874.431,78.19,333.24,325.69,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+875.441,78.31,343.57,334.91,1605,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+876.439,78.25,326.62,351.94,1695,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+877.448,77.22,313.73,276.85,1650,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+878.432,76.59,327.34,341.46,1650,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+879.445,77.03,328.88,315.98,1650,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+880.448,78.91,335.64,326.93,1605,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+881.439,77.56,323.82,352.28,1695,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+882.439,78.03,338.16,335.32,1650,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+883.445,77.31,332.73,296.59,1635,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+884.439,77.81,333.46,362.84,1605,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+885.442,77.91,342.84,335.20,1650,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+886.43,78.09,316.62,350.50,1695,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+887.43,76.91,325.22,375.20,1635,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+888.427,75.38,332.22,288.99,1740,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+889.439,78.03,320.92,248.49,1680,9501,22773,100,70,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+890.443,78.75,324.75,376.95,1500,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+891.434,77.62,326.00,353.27,1695,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+892.445,68.00,244.15,150.87,1755,9501,22773,100,70,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+893.421,76.31,256.07,332.29,1815,9501,22773,99,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+894.416,77.16,341.66,338.05,1815,9501,22773,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+895.424,77.41,335.01,338.02,1860,9501,22773,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+896.423,77.78,341.67,352.93,1800,9501,22773,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+897.439,77.22,333.84,332.86,1860,9501,22773,99,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+898.454,75.66,329.91,197.94,1860,9501,22773,22,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+899.457,63.16,100.35,87.93,780,5001,22773,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+900.455,61.59,85.23,80.86,210,5001,22773,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+901.444,60.75,80.16,79.95,210,5001,22773,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+902.448,59.97,79.83,79.71,210,5001,22773,2,69,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+903.459,59.44,79.12,79.02,210,5001,22773,2,67,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+904.451,56.88,43.86,35.35,210,810,22773,0,65,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+905.444,55.84,33.11,32.18,210,405,22773,0,62,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+906.443,55.28,27.07,28.13,210,405,22773,0,59,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+907.445,54.69,25.37,23.12,210,405,22781,0,56,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+908.445,54.31,26.07,27.13,210,405,22783,0,53,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+909.442,53.72,25.45,22.98,210,405,22805,0,51,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+910.434,53.31,25.43,27.11,210,405,22804,0,48,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+911.46,55.59,62.88,79.06,780,5001,22806,0,46,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+912.448,55.56,79.03,79.30,780,5001,22804,1,44,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+913.445,53.41,59.19,21.94,210,405,22804,0,42,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+914.458,52.59,23.58,27.91,210,405,22803,4,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+915.453,51.97,23.03,21.31,210,405,22798,0,40,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+916.461,51.72,22.71,26.30,210,405,22796,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+917.461,51.44,22.48,22.75,210,405,22794,2,38,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+918.454,51.09,22.49,27.38,210,405,22789,1,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+919.445,50.78,21.63,21.30,210,405,22783,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+920.445,50.59,21.75,23.61,210,405,22782,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+921.463,50.50,22.60,20.72,210,405,22779,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+922.457,50.19,21.93,25.04,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+923.449,50.00,22.13,20.58,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+924.457,49.97,22.15,25.23,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+925.441,49.72,22.96,22.24,210,405,22773,1,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+926.445,49.53,21.68,24.35,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+927.454,49.38,21.30,21.76,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+928.43,49.19,21.24,22.39,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+929.446,49.09,23.16,22.18,210,405,22773,10,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+930.436,48.94,22.68,23.93,210,405,22773,10,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+931.418,52.56,48.89,129.83,780,5001,22773,88,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+932.412,54.81,125.37,120.96,780,5001,22773,76,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+933.422,55.25,122.74,127.54,780,5001,22773,87,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+934.422,55.53,123.14,119.94,780,5001,22773,66,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+935.438,55.44,122.51,119.57,780,5001,22773,82,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+936.437,55.94,120.45,137.28,930,5001,22773,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+937.441,57.12,151.95,153.02,1140,5001,22773,98,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+938.423,59.66,185.51,219.87,1365,9501,22773,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+939.427,62.19,231.62,253.42,1575,9501,22773,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+940.424,65.41,269.56,308.96,1740,9501,22773,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+941.413,68.78,321.83,341.64,1845,9501,22773,97,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+942.423,67.34,317.17,310.71,1920,9501,22773,99,32,P2,Not Active,Not Active,Active,0,0,0,Not Active
+943.453,56.50,117.68,81.54,780,5001,22773,1,35,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+944.453,55.38,79.16,78.05,210,5001,22773,2,37,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+945.445,54.97,77.98,77.95,210,5001,22773,0,38,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+946.43,54.62,77.94,77.98,210,5001,22773,0,39,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+947.459,54.44,77.94,77.94,210,5001,22773,0,40,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+948.443,52.12,61.56,29.54,210,810,22773,0,40,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+949.445,51.31,30.36,29.22,210,810,22773,0,40,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+950.434,50.81,25.59,20.89,210,405,22773,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+951.46,50.47,22.85,22.82,210,405,22773,0,38,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+952.434,50.28,22.49,24.00,210,405,22773,2,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+953.437,49.88,22.26,22.23,210,405,22773,1,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+954.448,49.59,21.50,20.44,210,405,22773,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+955.454,49.44,21.88,20.50,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+956.44,49.09,21.13,20.25,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+957.46,48.97,21.65,20.24,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+958.439,48.78,21.37,20.49,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+959.453,48.56,21.46,20.18,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+960.461,48.41,21.08,20.27,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+961.462,48.28,21.41,22.95,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+962.445,48.16,21.21,21.64,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+963.468,47.91,21.51,20.12,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+964.451,47.81,20.94,19.86,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+965.457,47.72,21.26,19.96,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+966.462,47.44,20.99,19.93,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+967.451,47.38,21.21,20.27,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+968.438,47.31,21.21,20.33,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+969.466,47.03,21.30,20.25,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+970.46,46.94,20.83,21.95,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+971.457,46.84,21.32,20.03,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+972.446,46.66,20.99,20.14,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+973.444,52.91,71.11,144.40,855,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+974.445,55.16,149.49,138.12,1125,5001,22773,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+975.441,59.69,180.79,220.76,1455,9501,22773,99,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+976.436,63.00,259.62,289.09,1875,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+977.434,65.34,311.07,334.46,1860,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+978.441,67.97,303.17,359.29,1845,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+979.437,68.78,308.97,299.07,1800,9501,22773,100,32,P2,Not Active,Not Active,Active,0,0,0,Not Active
+980.433,66.00,304.00,278.90,1785,9501,22773,100,34,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+981.412,60.56,218.26,151.48,1935,9501,22773,100,36,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+982.429,68.88,296.44,349.36,1845,9501,22773,98,38,P2,Not Active,Not Active,Active,0,0,0,Not Active
+983.426,69.50,339.61,348.84,1830,9501,22773,98,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+984.416,69.69,329.38,342.33,1860,9501,22773,98,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+985.431,70.47,329.92,340.67,1830,9501,22773,97,42,P2,Not Active,Not Active,Active,0,0,0,Not Active
+986.428,70.59,317.26,340.00,1905,9501,22773,98,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+987.46,64.56,321.01,214.19,1305,9501,22773,33,45,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+988.453,57.81,102.04,81.43,780,5001,22773,1,46,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+989.45,56.41,79.39,78.13,210,5001,22773,0,47,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+990.445,55.81,78.07,77.99,210,5001,22773,0,47,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+991.458,55.47,78.00,77.97,210,5001,22773,0,48,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+992.461,55.06,78.02,78.04,210,5001,22773,0,47,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+993.454,52.66,60.31,30.24,210,810,22773,0,47,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+994.45,51.75,31.08,30.88,210,810,22773,0,46,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+995.444,51.34,27.09,23.27,210,405,22773,0,44,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+996.441,50.78,22.20,24.26,210,405,22773,2,42,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+997.456,50.38,22.51,22.36,210,405,22773,2,40,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+998.454,50.12,21.20,20.45,210,405,22773,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+999.447,49.69,21.82,20.74,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1000.453,49.41,21.14,20.55,210,405,22773,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1001.459,49.25,21.60,20.18,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1002.452,48.94,20.83,19.73,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1003.452,48.78,21.28,20.26,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1004.459,48.56,20.90,20.23,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1005.458,48.44,21.56,20.61,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1006.456,48.25,21.13,21.89,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1007.446,48.00,21.60,22.48,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1008.454,47.94,20.98,20.69,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1009.45,47.66,21.37,20.78,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1010.463,47.53,21.36,20.64,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1011.439,47.44,21.49,20.48,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1012.449,47.12,20.93,20.19,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1013.455,47.06,21.32,20.74,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1014.459,46.94,20.95,21.81,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1015.45,46.72,21.25,22.73,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1016.449,46.56,20.74,22.53,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1017.434,46.41,20.95,20.34,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1018.428,52.03,61.73,161.77,810,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1019.438,54.66,152.32,179.49,1065,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1020.437,58.47,195.37,241.46,1410,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1021.432,64.78,269.62,295.91,1770,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1022.43,67.56,325.09,352.42,1725,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1023.444,67.19,323.99,343.29,1770,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1024.434,69.44,321.36,270.03,1845,9501,22773,100,32,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1025.433,69.38,314.93,295.30,1815,9501,22773,100,35,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1026.434,69.16,321.50,315.52,1800,9501,22773,100,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1027.446,69.19,324.64,350.89,1590,9501,22773,99,40,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1028.436,71.38,324.38,294.39,1755,9501,22773,100,42,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1029.435,71.31,308.77,355.17,1665,9501,22773,100,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1030.434,71.97,314.39,354.26,1785,9501,22773,100,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1031.443,73.22,330.23,360.06,1575,9501,22773,100,45,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1032.44,73.41,328.92,373.41,1635,9501,22773,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1033.433,73.34,330.74,368.18,1635,9501,22773,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1034.432,73.81,330.36,348.22,1650,9501,22773,100,50,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1035.452,73.44,323.38,326.02,1650,9501,22773,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1036.432,74.03,324.70,330.14,1620,9501,22773,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1037.437,73.47,325.68,278.56,1650,9501,22773,100,53,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1038.441,74.38,313.44,333.83,1590,9501,22773,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1039.432,74.91,317.89,335.18,1650,9501,22773,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1040.445,74.81,320.16,346.70,1635,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1041.427,75.19,319.42,367.39,1620,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1042.432,71.00,302.42,328.62,1515,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1043.432,72.75,329.77,325.80,1755,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1044.443,74.25,330.03,306.52,1770,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1045.428,74.84,329.25,329.92,1800,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1046.442,71.62,329.53,280.07,1665,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1047.432,75.28,319.46,275.17,1605,9501,22773,100,58,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1048.444,75.47,322.36,279.88,1815,9501,22773,100,59,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1049.454,75.00,330.72,350.80,1770,9501,22773,100,59,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1050.443,74.22,325.64,318.16,1800,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1051.426,74.31,319.93,331.20,1755,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1052.429,74.91,333.31,331.77,1725,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1053.43,73.00,322.30,299.63,1650,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1054.446,74.75,321.15,360.65,1605,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1055.441,75.88,337.77,361.62,1605,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1056.432,75.38,328.12,324.60,1755,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1057.445,77.03,335.53,336.58,1680,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1058.443,75.84,331.26,298.62,1665,9501,22773,100,62,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1059.437,76.00,330.97,314.38,1650,9501,22773,100,63,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1060.429,76.19,322.32,338.28,1695,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1061.43,76.31,335.95,343.24,1665,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1062.45,77.62,331.25,329.49,1620,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1063.426,76.56,324.15,382.64,1515,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1064.435,75.50,322.85,360.86,1725,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1065.436,75.84,322.99,327.42,1800,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1066.445,75.88,318.01,254.87,1710,9501,22773,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1067.442,75.47,316.00,338.97,1770,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1068.435,67.00,270.30,134.15,1590,9501,22773,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1069.434,72.47,193.97,327.27,1905,9501,22773,99,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1070.424,75.16,332.10,346.70,1785,9501,22773,98,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1071.42,75.03,335.17,341.21,1845,9501,22773,99,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1072.418,75.72,331.89,343.32,1860,9501,22773,98,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1073.434,75.69,333.13,330.24,1890,9501,22773,98,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1074.424,75.31,334.47,341.66,1845,9501,22773,98,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1075.452,63.47,198.34,86.66,780,5001,22773,0,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1076.459,61.25,84.75,83.23,780,5001,22773,0,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1077.436,60.22,79.92,79.11,210,5001,22773,2,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1078.454,59.41,78.86,78.75,210,5001,22773,1,65,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1079.46,58.91,78.60,78.48,210,5001,22773,0,64,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1080.462,58.47,78.45,78.33,210,5001,22773,0,62,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1081.449,55.59,38.97,32.27,210,810,22773,0,60,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1082.449,54.78,31.89,26.37,210,405,22773,0,58,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1083.445,54.16,24.85,23.87,210,405,22773,0,55,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1084.462,53.59,23.67,22.98,210,405,22773,0,52,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1085.456,53.22,23.67,23.86,210,405,22773,1,50,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1086.451,52.69,23.40,24.20,210,405,22773,2,47,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1087.45,52.38,22.59,21.15,210,405,22773,1,45,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1088.445,52.03,22.06,21.21,210,405,22773,0,42,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1089.461,51.62,22.87,22.82,210,405,22773,0,40,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1090.457,51.31,22.52,21.50,210,405,22773,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1091.454,51.03,22.46,21.70,210,405,22773,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1092.462,50.69,21.92,21.16,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1093.461,50.47,22.02,20.98,210,405,22773,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1094.454,50.22,21.43,21.90,210,405,22773,1,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1095.445,50.09,21.87,22.81,210,405,22773,2,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1096.446,49.81,21.49,20.39,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1097.464,49.62,21.67,20.95,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1098.458,49.53,21.21,20.75,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1099.46,49.19,21.45,20.61,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1100.443,49.09,21.06,20.97,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1101.456,49.00,21.52,20.56,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1102.459,48.75,21.18,20.56,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1103.453,48.59,21.19,21.51,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1104.445,48.47,20.91,22.25,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1105.423,48.38,21.66,20.25,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1106.427,48.25,22.63,21.32,210,405,22773,5,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1107.445,55.25,105.85,146.21,900,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1108.438,57.44,162.54,165.67,1185,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1109.437,63.44,215.69,270.74,1545,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1110.429,67.75,286.83,291.55,1815,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1111.445,69.88,325.87,356.92,1680,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1112.436,68.25,319.21,228.87,1620,9501,22773,100,33,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1113.445,69.84,317.03,279.66,1680,9501,22773,100,36,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1114.43,70.47,318.94,358.49,1785,9501,22773,100,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1115.444,70.84,313.04,316.02,1755,9501,22773,100,41,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1116.44,68.50,329.88,325.95,1740,9501,22773,100,43,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1117.439,68.28,316.04,324.36,1740,9501,22773,100,45,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1118.435,72.75,314.30,331.71,1635,9501,22773,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1119.445,71.81,316.18,338.67,1680,9501,22773,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1120.461,72.28,330.78,315.36,1725,9501,22773,100,49,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1121.43,72.84,323.02,279.44,1680,9501,22773,100,50,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1122.433,73.09,324.02,285.72,1770,9501,22773,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1123.427,74.28,333.59,343.88,1695,9501,22773,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1124.439,73.50,323.95,313.26,1740,9501,22773,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1125.447,74.12,327.41,312.79,1725,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1126.438,72.78,327.24,290.75,1725,9501,22773,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1127.436,74.16,317.45,315.58,1740,9501,22773,100,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1128.446,75.09,336.70,323.02,1620,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1129.444,74.00,327.65,295.38,1680,9501,22773,100,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1130.436,72.72,316.18,202.90,1650,9501,22773,100,58,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1131.428,72.72,298.55,290.21,1635,9501,22773,95,58,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1132.429,75.50,333.42,322.20,1725,9501,22773,100,59,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1133.44,74.28,331.68,323.60,1680,9501,22773,100,59,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1134.438,75.19,328.38,298.01,1710,9501,22773,100,60,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1135.44,75.44,330.27,360.58,1725,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1136.43,75.97,330.57,318.13,1710,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1137.446,75.09,325.89,273.00,1650,9501,22773,100,61,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1138.443,75.97,324.91,252.27,1680,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1139.429,76.66,318.09,331.05,1605,9501,22773,100,62,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1140.435,76.97,322.08,378.62,1620,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1141.429,76.09,326.29,388.95,1515,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1142.432,75.88,333.36,381.92,1500,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1143.439,75.19,326.84,365.82,1485,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1144.437,74.69,332.17,318.70,1725,9501,22773,100,63,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1145.428,76.16,332.17,343.22,1800,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1146.443,76.09,328.57,311.80,1605,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1147.46,77.97,340.40,356.89,1485,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1148.43,76.03,332.87,339.65,1680,9501,22773,100,64,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1149.444,75.69,328.62,293.57,1695,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1150.431,75.94,320.74,308.12,1770,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1151.445,76.62,333.49,321.42,1755,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1152.436,75.66,325.82,362.84,1725,9501,22773,100,65,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1153.432,76.16,321.12,325.21,1680,9501,22773,100,65,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1154.434,77.12,329.08,337.99,1710,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1155.445,77.12,330.50,330.54,1620,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1156.436,76.91,329.79,361.82,1620,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1157.429,77.44,320.95,358.93,1725,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1158.434,75.19,333.46,338.03,1785,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1159.434,76.03,334.15,337.11,1710,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1160.439,76.94,336.82,315.58,1740,9501,22773,100,66,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1161.429,78.03,328.28,340.79,1635,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1162.433,76.28,327.88,290.02,1650,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1163.43,77.19,324.91,322.82,1680,9501,22773,100,67,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1164.444,77.53,338.42,328.67,1650,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1165.436,77.41,330.40,343.04,1605,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1166.434,77.62,318.23,351.84,1710,9501,22773,100,67,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1167.433,77.12,327.61,307.39,1710,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1168.445,76.19,316.89,351.55,1710,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1169.438,77.75,330.16,332.93,1605,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1170.445,75.88,318.55,296.81,1590,9501,22773,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1171.444,77.94,337.25,332.39,1725,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1172.442,77.22,333.39,329.29,1605,9501,22773,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1173.444,77.34,330.29,337.25,1605,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1174.45,77.94,328.29,309.85,1635,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1175.429,75.19,326.22,304.72,1740,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1176.428,77.69,326.08,341.35,1635,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1177.43,75.09,337.53,353.07,1755,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1178.443,77.72,335.80,370.78,1710,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1179.435,76.72,328.39,293.94,1695,9501,22773,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1180.435,78.53,328.00,378.69,1500,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1181.428,77.69,329.19,350.15,1710,9501,22773,100,68,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1182.441,72.72,318.51,250.31,1590,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1183.435,76.50,323.52,316.65,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1184.444,74.81,321.03,283.84,1470,9501,22773,100,68,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1185.427,76.72,312.03,314.02,1725,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1186.445,78.16,329.80,358.44,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1187.445,76.69,331.22,353.99,1695,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1188.435,77.00,336.05,313.62,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1189.445,77.72,331.82,355.65,1650,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1190.442,77.00,322.04,307.19,1680,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1191.43,78.69,330.57,367.72,1485,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1192.433,78.38,343.89,358.50,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1193.429,75.97,320.17,307.89,1785,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1194.43,77.28,331.69,320.79,1725,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1195.439,76.91,329.69,325.33,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1196.441,74.94,335.86,314.65,1650,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1197.433,78.16,320.42,379.20,1575,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1198.431,78.06,336.53,355.84,1710,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1199.445,76.34,303.70,349.47,1620,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1200.442,76.97,331.63,303.58,1620,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1201.451,76.97,327.05,324.49,1590,9501,22773,100,69,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1202.43,78.59,330.80,373.92,1470,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1203.434,77.47,328.95,328.73,1695,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1204.444,77.88,331.45,327.39,1740,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1205.44,78.06,330.67,348.51,1680,9501,22773,100,70,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1206.438,77.38,333.17,329.45,1680,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1207.447,79.19,330.79,355.93,1485,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1208.445,77.09,319.72,300.78,1695,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1209.439,75.09,331.03,320.53,1785,9501,22773,100,69,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1210.422,78.00,331.67,317.77,1740,9501,22773,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1211.443,77.94,318.75,327.01,1650,9501,22782,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1212.447,77.72,313.93,350.77,1695,9501,22782,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1213.431,76.38,332.83,360.77,1800,9501,22782,100,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1214.434,68.16,276.89,148.58,1740,9501,22782,100,70,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1215.432,75.44,213.81,326.91,1830,9501,22778,99,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1216.425,76.06,338.00,314.75,1770,9501,22783,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1217.42,76.56,339.57,339.75,1860,9501,22781,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1218.419,76.53,341.26,344.39,1860,9501,22781,97,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1219.425,77.00,333.01,335.46,1845,9501,22781,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1220.426,77.25,343.28,344.44,1815,9501,22780,98,70,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1221.442,66.69,292.92,97.46,780,5001,22780,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1222.444,62.47,90.09,86.61,780,5001,22780,0,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1223.448,61.19,83.89,81.14,255,5001,22773,1,70,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1224.444,60.31,80.39,79.97,210,5001,22773,1,69,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1225.445,59.69,79.70,79.64,210,5001,22773,0,68,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1226.439,59.19,79.48,79.41,210,5001,22773,0,66,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1227.443,56.81,66.46,33.11,210,810,22773,0,64,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1228.445,55.75,33.06,28.05,210,405,22773,0,61,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1229.449,55.06,26.10,25.06,210,405,22773,0,58,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1230.444,54.50,25.61,24.07,210,405,22773,0,56,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1231.453,53.97,25.73,24.02,210,405,22773,0,53,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1232.46,53.50,24.58,24.86,210,405,22773,2,50,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1233.445,53.25,23.75,25.87,210,405,22773,0,47,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1234.45,52.66,24.65,24.20,210,405,22773,0,45,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1235.461,52.38,23.44,22.59,210,405,22773,0,43,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1236.461,52.12,23.52,22.12,210,405,22773,0,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1237.454,51.69,22.75,21.77,210,405,22773,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1238.446,51.44,23.05,21.95,210,405,22773,0,38,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1239.462,51.22,22.42,21.70,210,405,22773,0,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1240.448,50.91,22.54,21.14,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1241.438,50.69,22.12,21.23,210,405,22773,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1242.452,50.50,22.47,23.39,210,405,22773,2,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1243.461,50.31,22.05,22.30,210,405,22773,1,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1244.462,50.00,22.20,21.12,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1245.451,49.88,21.79,21.22,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1246.444,49.81,22.13,20.84,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1247.434,49.56,21.65,21.24,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1248.45,49.47,22.63,21.20,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1249.46,49.31,21.76,20.81,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1250.458,49.16,21.90,20.24,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1251.442,48.91,21.49,23.35,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1252.438,48.84,23.42,20.47,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1253.441,48.81,22.83,20.77,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1254.415,52.97,61.62,123.56,780,5001,22773,81,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1255.421,55.22,130.06,133.22,795,5001,22773,97,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1256.424,54.78,123.84,118.05,780,5001,22773,73,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1257.42,55.47,122.29,129.02,780,5001,22773,84,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1258.44,55.62,124.44,103.63,780,5001,22773,77,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1259.417,56.12,123.33,144.48,930,5001,22773,99,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1260.433,57.31,158.84,155.02,1155,5001,22773,98,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1261.437,59.94,199.57,216.62,1410,9501,22773,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1262.419,62.28,228.94,266.41,1590,9501,22773,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1263.424,67.47,303.10,333.84,1785,9501,22773,98,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1264.435,58.84,255.57,83.73,780,5001,22773,0,31,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1265.43,55.38,80.44,79.17,780,5001,22773,0,33,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1266.447,54.69,78.40,78.04,210,5001,22773,0,34,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1267.434,54.25,77.97,77.90,210,5001,22773,0,35,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1268.451,54.03,77.95,77.96,210,5001,22773,1,36,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1269.43,53.91,77.96,77.94,210,5001,22773,2,36,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1270.457,51.12,40.93,29.92,210,810,22773,0,36,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1271.435,50.59,30.22,29.41,210,405,22773,0,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1272.437,50.22,23.46,21.12,210,405,22773,0,36,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1273.435,49.88,21.89,20.95,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1274.452,49.62,22.56,20.26,210,405,22773,0,34,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1275.459,49.34,21.20,20.69,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1276.451,49.28,21.93,20.29,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1277.454,48.97,21.72,22.08,210,405,22773,2,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1278.462,48.72,21.76,22.84,210,405,22773,2,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1279.462,48.66,21.30,20.53,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1280.455,48.38,21.67,20.12,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1281.432,48.22,21.11,20.55,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1282.436,48.09,21.39,20.06,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1283.464,47.81,20.87,20.07,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1284.446,47.78,21.18,19.77,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1285.446,47.62,20.73,19.70,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1286.435,47.50,21.02,21.52,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1287.462,47.28,20.80,22.33,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1288.462,47.16,20.99,20.06,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1289.453,47.06,20.59,19.91,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1290.445,46.78,21.09,20.06,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1291.448,46.75,20.47,19.47,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1292.444,46.72,21.04,19.73,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1293.453,46.41,20.28,19.48,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1294.437,46.59,22.35,31.62,210,405,22773,46,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1295.448,53.69,114.10,150.18,945,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1296.429,56.09,154.29,162.83,1230,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1297.442,60.47,217.71,284.49,1605,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1298.435,63.72,286.71,293.67,1800,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1299.428,67.62,312.20,310.63,1755,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1300.445,68.03,306.59,351.55,1680,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1301.429,67.91,307.57,275.13,1725,9501,22773,100,33,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1302.435,61.19,280.38,147.06,1815,9501,22773,100,36,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1303.43,69.44,231.43,358.21,1785,9501,22773,99,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1304.423,68.91,338.70,351.67,1875,9501,22773,97,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1305.44,68.66,329.01,321.53,1920,9501,22773,98,40,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1306.439,70.22,333.58,332.02,1875,9501,22773,98,41,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1307.417,70.53,335.72,317.46,1830,9501,22773,98,43,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1308.446,57.66,169.43,80.08,780,5001,22773,0,45,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1309.456,56.25,79.04,78.52,270,5001,22773,0,46,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1310.462,55.53,78.05,77.95,210,5001,22773,0,47,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1311.435,54.94,77.94,77.95,210,5001,22773,0,47,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1312.445,54.66,78.00,78.01,210,5001,22773,1,47,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1313.445,53.84,77.92,77.94,210,810,22773,2,46,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1314.446,51.53,31.66,30.07,210,810,22773,0,45,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1315.449,50.81,28.92,21.72,210,405,22773,0,43,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1316.455,50.41,23.39,21.58,210,405,22773,0,41,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1317.448,50.03,21.97,21.19,210,405,22773,0,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1318.46,49.59,22.44,20.89,210,405,22773,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1319.443,49.31,21.49,21.16,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1320.45,49.19,22.10,22.25,210,405,22773,1,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1321.445,48.78,21.60,23.25,210,405,22773,2,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1322.46,48.59,22.00,22.10,210,405,22773,2,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1323.454,48.41,21.39,20.63,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1324.458,48.12,21.50,20.06,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1325.448,47.97,20.91,19.93,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1326.453,47.78,21.24,19.73,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1327.448,47.66,20.80,20.01,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1328.449,47.41,21.22,19.95,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1329.455,47.25,20.89,20.18,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1330.464,47.22,21.10,21.69,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1331.45,46.94,20.90,21.15,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1332.46,46.78,21.24,20.24,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1333.445,46.69,20.72,19.71,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1334.451,46.44,21.22,19.84,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1335.443,46.34,20.79,19.68,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1336.434,46.22,20.89,19.51,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1337.462,46.09,20.43,19.92,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1338.429,48.59,28.97,48.68,780,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1339.431,54.38,141.30,160.31,1035,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1340.445,58.22,186.51,227.52,1365,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1341.452,64.44,263.62,331.08,1755,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1342.453,67.50,340.38,361.13,1785,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1343.444,66.25,313.80,337.77,1770,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1344.429,67.88,319.26,322.51,1830,9501,22773,100,33,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1345.432,68.44,315.52,324.50,1830,9501,22773,100,35,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1346.438,68.97,319.04,311.98,1605,9501,22773,100,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1347.435,68.94,325.93,348.50,1725,9501,22773,100,39,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1348.427,68.34,312.58,217.83,1635,9501,22773,100,40,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1349.445,69.22,315.45,336.31,1785,9501,22773,100,42,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1350.445,72.03,324.83,327.02,1635,9501,22773,99,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1351.433,61.12,205.62,151.86,1935,9501,22773,100,45,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1352.423,70.09,249.39,348.14,1875,9501,22773,98,46,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1353.445,70.12,333.89,341.63,1845,9501,22773,97,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1354.418,71.09,332.70,326.66,1845,9501,22773,98,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1355.434,70.81,332.20,324.84,1800,9501,22773,97,48,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1356.41,71.50,320.76,351.39,1845,9501,22773,98,49,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1357.459,72.06,325.67,338.34,1845,9501,22773,98,49,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1358.46,58.69,138.75,80.93,780,5001,22773,0,50,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1359.441,57.34,79.66,78.90,210,5001,22773,0,50,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1360.446,56.53,78.22,78.10,210,5001,22773,0,50,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1361.45,56.06,78.14,78.13,210,5001,22773,0,50,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1362.445,55.66,78.13,78.03,210,5001,22773,0,50,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1363.461,53.69,69.70,34.94,210,810,22773,0,49,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1364.448,52.31,31.17,30.39,210,810,22773,0,48,P5,Not Active,Not Active,Not Active,0,0,0,Not Active
+1365.456,51.81,27.88,21.29,210,405,22773,2,46,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1366.448,51.38,22.46,21.09,210,405,22773,2,44,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1367.452,50.78,21.40,22.63,210,405,22773,2,42,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1368.439,50.50,22.53,21.15,210,405,22773,1,39,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1369.451,50.19,21.41,20.98,210,405,22773,0,37,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1370.449,49.78,22.08,21.03,210,405,22773,0,35,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1371.448,49.50,21.43,20.61,210,405,22773,0,33,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1372.458,49.28,21.70,20.70,210,405,22773,0,32,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1373.459,49.09,21.35,20.59,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1374.445,48.78,21.81,20.67,210,405,22773,0,31,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1375.444,48.59,21.04,20.49,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1376.461,48.53,21.29,21.79,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1377.447,48.12,20.66,20.32,210,405,22773,1,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1378.444,48.00,21.24,20.41,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1379.445,47.91,20.90,20.32,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1380.455,47.66,21.36,20.17,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1381.463,47.50,20.88,20.15,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1382.461,47.38,21.22,20.07,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1383.444,47.25,20.81,20.25,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1384.458,47.09,21.27,22.00,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1385.462,46.84,20.89,22.22,210,405,22773,2,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1386.43,46.78,21.36,20.25,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1387.444,46.50,20.64,20.06,210,405,22773,0,30,P8,Not Active,Not Active,Not Active,0,0,0,Not Active
+1388.437,48.94,38.73,137.28,780,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1389.429,54.81,151.98,161.54,1035,5001,22773,100,30,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1390.446,58.19,184.73,235.20,1350,9501,22773,100,30,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1391.43,64.09,267.48,338.80,1755,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1392.445,68.62,343.69,356.04,1710,9501,22773,100,30,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1393.448,69.00,344.75,359.91,1710,9501,22773,100,31,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1394.435,68.44,336.31,359.17,1650,9501,22773,100,34,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1395.423,70.31,333.85,342.58,1635,9501,22773,100,37,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1396.431,70.00,334.39,274.15,1725,9501,22773,100,40,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1397.445,69.84,312.74,342.11,1635,9501,22773,100,42,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1398.436,71.19,327.19,347.82,1725,9501,22773,100,44,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1399.439,68.59,313.76,366.36,1725,9501,22773,100,45,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1400.44,69.81,322.36,337.31,1725,9501,22777,100,46,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1401.427,71.47,336.45,349.26,1755,9501,22777,100,47,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1402.445,71.72,332.37,342.67,1665,9501,22777,100,48,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1403.442,70.97,329.11,340.30,1620,9501,22777,100,49,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1404.434,72.09,332.66,369.15,1665,9501,22777,100,51,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1405.434,73.22,341.17,315.45,1740,9501,22777,100,51,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1406.456,72.72,334.17,342.36,1635,9501,22777,100,52,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1407.428,71.44,313.84,312.98,1755,9501,22777,100,53,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1408.437,68.88,312.51,340.79,1680,9501,22777,100,54,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1409.433,73.84,314.18,302.95,1785,9501,22777,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1410.433,72.81,319.02,287.87,1800,9501,22777,100,55,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1411.438,73.53,314.94,329.87,1755,9501,22777,100,55,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1412.438,66.00,276.53,143.44,1680,9501,22777,100,56,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1413.431,68.31,179.29,307.83,1905,9501,22777,99,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1414.422,73.66,329.61,330.67,1845,9501,22777,98,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1415.417,73.03,332.40,327.62,1860,9501,22777,98,56,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1416.435,72.97,333.55,327.40,1875,9501,22777,99,56,P2,Not Active,Not Active,Not Active,0,0,0,Not Active
+1417.433,73.84,339.44,344.73,1845,9501,22777,97,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1418.412,74.09,337.63,336.74,1830,9501,22777,98,57,P2,Not Active,Not Active,Active,0,0,0,Not Active
+1419.464,62.97,244.80,88.70,780,5001,22777,0,57,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1420.448,59.94,84.69,80.81,780,5001,22777,1,58,P3,Not Active,Not Active,Not Active,0,0,0,Not Active
+1421.443,58.84,79.30,78.51,210,5001,22777,1,58,P3,Not Active,Not Active,Not Active,0,0,0,Not Active

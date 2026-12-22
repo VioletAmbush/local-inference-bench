@@ -1,0 +1,46 @@
+{
+  "model": "u4",
+  "profile": "stock",
+  "stage": "D",
+  "window": 262144,
+  "placement": {
+    "conversation_cache_mib": 32512,
+    "experts_ram_gib": 56.24,
+    "gpu_experts": 6473,
+    "gpu_expert_cache_gib": 14.77
+  },
+  "guard_version": 5,
+  "guard_counts": {
+    "fast": 13212,
+    "windows": 592,
+    "clock_dips": 80,
+    "power_dips": 11,
+    "sustained_clock_dips": 0
+  },
+  "matches": 0,
+  "engine": "0.1.73",
+  "versions": {
+    "client_python": "3.10.0",
+    "control_build": "0.1.72",
+    "control_commit": "70ac2f24647cbd6c645de9e8916ea30435aa9f86",
+    "strata_cli": "0.2.24",
+    "strata_python": "3.12.15"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3090",
+    "driver": "621.47",
+    "vram_mib": "24576",
+    "limit_w": "350.00",
+    "default_limit_w": "350.00"
+  },
+  "windows_s": {
+    "load": [
+      0.0,
+      90.381
+    ],
+    "idle": [
+      92.456,
+      107.489
+    ]
+  }
+}

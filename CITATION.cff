@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+type: dataset
+title: "256K on one RTX 3090 — Qwen3.8-Flash-Next on a DDR4 workstation"
+message: "Please cite VioletAmbush and the dataset version. The dataset is licensed under CC BY 4.0 where rights apply. The analysis code uses the MIT License."
+license: CC-BY-4.0
+authors:
+  - name: "VioletAmbush"
+version: "1.0"
+url: "https://github.com/VioletAmbush/local-inference-bench"
+abstract: "Single-stream measurements of five Qwen3.8-Flash-Next builds at stock and 825 mV, including prompt processing, generation, board energy and temperatures. Retrieval was tested at 825 mV only."
+keywords:
+  - local inference
+  - RTX 3090
+  - Strata
+  - undervolting
+  - retrieval

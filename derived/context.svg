@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">RTX 3090 latency by input length and generation rate by build</title>
+<desc id="desc">At 256K input, almost 95 percent of active time passed before the first generated token. Build medians span 76.8 to 87.8 tokens per second at stock and 72.0 to 79.7 at 825 mV.</desc>
+<rect width="1200" height="650" rx="14" fill="#f9fbfb"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="42.0" y="43.0" text-anchor="start" font-size="16" fill="#007873" font-weight="700">RTX 3090    /    QWEN3.8-FLASH-NEXT    /    STRATA 0.1.73</text>
+<text x="42.0" y="93.0" text-anchor="start" font-size="35" fill="#112f42" font-weight="700">At 256K, the first token took most of the time</text>
+<text x="42.0" y="127.0" text-anchor="start" font-size="19" fill="#465f70" font-weight="400">One stream   ·   262,144-token window   ·   512 reasoning tokens per request   ·   No prompt reuse</text>
+<rect x="42.0" y="155.0" width="1116.0" height="2.0" fill="#e1e9e9"/>
+<rect x="607.0" y="187.0" width="1.0" height="345.0" fill="#e1e9e9"/>
+<text x="42.0" y="202.0" text-anchor="start" font-size="23" fill="#112f42" font-weight="700">Mean time per request</text>
+<text x="42.0" y="231.0" text-anchor="start" font-size="17" fill="#465f70" font-weight="400">Stock, 15 requests per input size</text>
+<text x="639.0" y="202.0" text-anchor="start" font-size="23" fill="#112f42" font-weight="700">Median decode at 256K</text>
+<text x="639.0" y="231.0" text-anchor="start" font-size="17" fill="#465f70" font-weight="400">Three prompts per build and profile</text>
+<rect x="43.0" y="254.0" width="14.0" height="14.0" fill="#007873"/>
+<text x="65.0" y="267.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="400">To first token</text>
+<rect x="205.0" y="254.0" width="14.0" height="14.0" fill="#dc7926"/>
+<text x="227.0" y="267.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="400">Remaining time</text>
+<circle cx="647.0" cy="261.0" r="6" fill="#112f42"/>
+<text x="662.0" y="267.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="400">Stock</text>
+<circle cx="753.0" cy="261.0" r="6" fill="#dc7926"/>
+<text x="768.0" y="267.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="400">825 mV</text>
+<text x="96.0" y="313.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">4K</text>
+<rect x="111.0" y="298.0" width="378.0" height="18.0" fill="#e1e9e9"/>
+<rect x="111.0" y="298.0" width="21.5" height="18.0" fill="#007873"/>
+<rect x="132.5" y="298.0" width="18.7" height="18.0" fill="#dc7926"/>
+<text x="568.0" y="313.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">12.8 s</text>
+<text x="96.0" y="352.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">16K</text>
+<rect x="111.0" y="337.0" width="378.0" height="18.0" fill="#e1e9e9"/>
+<rect x="111.0" y="337.0" width="29.0" height="18.0" fill="#007873"/>
+<rect x="140.0" y="337.0" width="17.6" height="18.0" fill="#dc7926"/>
+<text x="568.0" y="352.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">14.8 s</text>
+<text x="96.0" y="391.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">32K</text>
+<rect x="111.0" y="376.0" width="378.0" height="18.0" fill="#e1e9e9"/>
+<rect x="111.0" y="376.0" width="49.2" height="18.0" fill="#007873"/>
+<rect x="160.2" y="376.0" width="17.6" height="18.0" fill="#dc7926"/>
+<text x="568.0" y="391.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">21.2 s</text>
+<text x="96.0" y="430.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">64K</text>
+<rect x="111.0" y="415.0" width="378.0" height="18.0" fill="#e1e9e9"/>
+<rect x="111.0" y="415.0" width="88.4" height="18.0" fill="#007873"/>
+<rect x="199.4" y="415.0" width="18.4" height="18.0" fill="#dc7926"/>
+<text x="568.0" y="430.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">33.9 s</text>
+<text x="96.0" y="469.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">128K</text>
+<rect x="111.0" y="454.0" width="378.0" height="18.0" fill="#e1e9e9"/>
+<rect x="111.0" y="454.0" width="163.9" height="18.0" fill="#007873"/>
+<rect x="274.9" y="454.0" width="18.9" height="18.0" fill="#dc7926"/>
+<text x="568.0" y="469.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">58.0 s</text>
+<text x="96.0" y="508.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">256K</text>
+<rect x="111.0" y="493.0" width="378.0" height="18.0" fill="#e1e9e9"/>
+<rect x="111.0" y="493.0" width="350.4" height="18.0" fill="#007873"/>
+<rect x="461.4" y="493.0" width="19.7" height="18.0" fill="#dc7926"/>
+<text x="568.0" y="508.0" text-anchor="end" font-size="17" fill="#112f42" font-weight="600">117.5 s</text>
+<rect x="910.0" y="300.0" width="1.0" height="205.0" fill="#e1e9e9"/>
+<text x="910.0" y="532.0" text-anchor="middle" font-size="15" fill="#465f70" font-weight="400">70</text>
+<rect x="967.5" y="300.0" width="1.0" height="205.0" fill="#e1e9e9"/>
+<text x="967.5" y="532.0" text-anchor="middle" font-size="15" fill="#465f70" font-weight="400">75</text>
+<rect x="1025.0" y="300.0" width="1.0" height="205.0" fill="#e1e9e9"/>
+<text x="1025.0" y="532.0" text-anchor="middle" font-size="15" fill="#465f70" font-weight="400">80</text>
+<rect x="1082.5" y="300.0" width="1.0" height="205.0" fill="#e1e9e9"/>
+<text x="1082.5" y="532.0" text-anchor="middle" font-size="15" fill="#465f70" font-weight="400">85</text>
+<rect x="1140.0" y="300.0" width="1.0" height="205.0" fill="#e1e9e9"/>
+<text x="1140.0" y="532.0" text-anchor="middle" font-size="15" fill="#465f70" font-weight="400">90</text>
+<text x="639.0" y="315.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">ISTA-DASLab IQ3_S</text>
+<rect x="1010.1" y="307.0" width="62.1" height="4.0" fill="#9aaeb6"/>
+<circle cx="1072.1" cy="309.0" r="6" fill="#112f42"/>
+<circle cx="1010.1" cy="309.0" r="6" fill="#dc7926"/>
+<text x="999.1" y="315.0" text-anchor="end" font-size="16" fill="#9f490d" font-weight="600">78.7</text>
+<text x="1083.1" y="315.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">84.1</text>
+<text x="639.0" y="362.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">DavidAU V1 IQ3_S</text>
+<rect x="1021.6" y="354.0" width="93.1" height="4.0" fill="#9aaeb6"/>
+<circle cx="1114.7" cy="356.0" r="6" fill="#112f42"/>
+<circle cx="1021.6" cy="356.0" r="6" fill="#dc7926"/>
+<text x="1010.6" y="362.0" text-anchor="end" font-size="16" fill="#9f490d" font-weight="600">79.7</text>
+<text x="1125.7" y="362.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">87.8</text>
+<text x="639.0" y="409.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">DavidAU V2 IQ3_S</text>
+<rect x="995.1" y="401.0" width="31.0" height="4.0" fill="#9aaeb6"/>
+<circle cx="1026.1" cy="403.0" r="6" fill="#112f42"/>
+<circle cx="995.1" cy="403.0" r="6" fill="#dc7926"/>
+<text x="984.1" y="409.0" text-anchor="end" font-size="16" fill="#9f490d" font-weight="600">77.4</text>
+<text x="1037.1" y="409.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">80.1</text>
+<text x="639.0" y="456.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">DavidAU V2 UD-IQ4_XS</text>
+<rect x="954.9" y="448.0" width="58.6" height="4.0" fill="#9aaeb6"/>
+<circle cx="1013.5" cy="450.0" r="6" fill="#112f42"/>
+<circle cx="954.9" cy="450.0" r="6" fill="#dc7926"/>
+<text x="943.9" y="456.0" text-anchor="end" font-size="16" fill="#9f490d" font-weight="600">73.9</text>
+<text x="1024.5" y="456.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">79.0</text>
+<text x="639.0" y="503.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">Unsloth UD-IQ4_XS</text>
+<rect x="933.0" y="495.0" width="55.2" height="4.0" fill="#9aaeb6"/>
+<circle cx="988.2" cy="497.0" r="6" fill="#112f42"/>
+<circle cx="933.0" cy="497.0" r="6" fill="#dc7926"/>
+<text x="922.0" y="503.0" text-anchor="end" font-size="16" fill="#9f490d" font-weight="600">72.0</text>
+<text x="999.2" y="503.0" text-anchor="start" font-size="16" fill="#112f42" font-weight="600">76.8</text>
+<text x="111.0" y="539.0" text-anchor="start" font-size="15" fill="#465f70" font-weight="400">Seconds, from request to stream end</text>
+<text x="639.0" y="532.0" text-anchor="start" font-size="15" fill="#465f70" font-weight="400">Generated tokens per second</text>
+<rect x="42.0" y="562.0" width="1116.0" height="1.0" fill="#e1e9e9"/>
+<text x="42.0" y="598.0" text-anchor="start" font-size="20" fill="#112f42" font-weight="700">At stock, 94.7% of 256K request time elapsed before the first token arrived.</text>
+<text x="42.0" y="628.0" text-anchor="start" font-size="17" fill="#465f70" font-weight="400">The first generated token was reasoning. These requests ended at the output cap without visible answers.</text>
+</g></svg>

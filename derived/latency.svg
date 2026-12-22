@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 270" width="1120" height="270" role="img" aria-labelledby="title desc">
+<title id="title">Where a 256K request spent its time</title>
+<desc id="desc">At stock, the first token took 111.2 seconds on average. The stream ended 6.3 seconds later. The output contained only reasoning.</desc>
+<rect width="1120" height="270" rx="12" fill="#f2f7f6"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#112f42">
+<g font-size="18" letter-spacing="1.4" font-weight="600">
+<text x="45" y="46" fill="#006860">256K INPUT   /   MEAN OF 15 STOCK REQUESTS</text>
+<text x="1075" y="46" text-anchor="end">117.5 s TOTAL</text>
+</g>
+<text x="44" y="119" font-size="48" font-weight="700">111.2 s<tspan dx="16" font-size="24" font-weight="400">to the first token</tspan></text>
+<text x="1075" y="119" text-anchor="end" font-size="24">Then<tspan dx="12" font-size="40" font-weight="700" fill="#a74b20">6.3 s</tspan><tspan dx="12">to finish</tspan></text>
+<rect x="45" y="149" width="975.078" height="32" fill="#007873"/>
+<rect x="1020.078" y="149" width="54.922" height="32" fill="#c35c15"/>
+<path d="M1020.078 144v42" stroke="#f2f7f6" stroke-width="3"/>
+<text x="45" y="230" font-size="22" font-weight="600" fill="#006860">94.7% of request time before the first token</text>
+<text x="1075" y="230" font-size="21" fill="#435e70" text-anchor="end">512 reasoning tokens · No visible answer</text>
+</g></svg>
